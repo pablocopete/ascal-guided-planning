@@ -1,0 +1,6 @@
+(pickup-laser loc0)
+(fire-laser loc0 loc1)
+(putdown-laser loc0)
+(move loc0 loc1)
+(move loc1 loc2)
+(pick-gold loc2)

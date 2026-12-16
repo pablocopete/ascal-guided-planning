@@ -1,0 +1,28 @@
+{
+ "domain": "satellite",
+ "problem": "problem-06",
+ "final_planner": "lama-first",
+ "solved": true,
+ "interactions": 38,
+ "interactions_failed": 23,
+ "restarts_used": 0,
+ "wall_sec": 49.843,
+ "final_stop": "converged",
+ "plan_length": 10,
+ "segments": [
+  {
+   "segment": 0,
+   "stop": "converged",
+   "interactions": 38,
+   "failed": 23,
+   "learned_operators": 5,
+   "learn_sec": 49.645,
+   "plan_sec": 0.188,
+   "plan_found": true,
+   "plan_length": 10,
+   "gt_valid": true,
+   "planner_status": "SOLVED_SATISFICING",
+   "dummy_effect_ops": []
+  }
+ ]
+}

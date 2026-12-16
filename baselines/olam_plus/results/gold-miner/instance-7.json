@@ -1,0 +1,31 @@
+{
+ "domain": "gold-miner",
+ "problem": "instance-7",
+ "final_planner": "lama-first",
+ "solved": true,
+ "interactions": 59,
+ "interactions_failed": 38,
+ "restarts_used": 0,
+ "wall_sec": 1.928,
+ "final_stop": "converged",
+ "plan_length": 18,
+ "segments": [
+  {
+   "segment": 0,
+   "stop": "converged",
+   "interactions": 59,
+   "failed": 38,
+   "learned_operators": 7,
+   "learn_sec": 1.739,
+   "plan_sec": 0.146,
+   "plan_found": true,
+   "plan_length": 18,
+   "gt_valid": true,
+   "planner_status": "SOLVED_SATISFICING",
+   "dummy_effect_ops": [
+    "detonate-bomb",
+    "pickup-bomb"
+   ]
+  }
+ ]
+}

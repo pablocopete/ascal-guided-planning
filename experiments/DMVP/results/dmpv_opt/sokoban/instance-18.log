@@ -1,0 +1,9 @@
+# argv: ['<repo>/experiments/ModelBased/scripts/loop_ascal_cascade.py', '--domain', 'sokoban', '--problem', 'problems/instance-18.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/olam', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--fd-mode-certify', 'lmcut', '--tiers', 'border,complete', '--terminate-on', 'hybrid-optimal', '--track-version-space']
+# log_file: <repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/olam/sokoban/instance-18.log
+# start_utc: 2026-07-27T10:09:53Z
+Loaded: domain.pddl + instance-18.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_engine_certify": "fast-downward-opt", "fd_mode": "hff", "fd_mode_certify": "lmcut", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "hybrid-optimal", "tier_backoff": true, "tiers": ["border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[planner_config_certify] {"ascal_version": "0.2.0", "engine": "fast-downward-opt", "fast_downward_search_config": "astar(lmcut())", "fast_downward_version": "24.06+", "fd_mode": "lmcut", "optimality_guarantee": "optimal", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[timing] initial UP export (sound): 0.0001s  |  inject: 0.0000s
+Planning actions (sound): 0

@@ -1,0 +1,14 @@
+{"converged_action_count": 0, "demos": 0, "elapsed": 7.4e-05, "iteration": 0, "probes": 0, "vs_n_pre": 34628174848, "vs_total": 10037492716608}
+{"converged_action_count": 0, "demos": 1, "elapsed": 0.178099, "iteration": 1, "probes": 1, "vs_n_pre": 34628043776, "vs_total": 10037206062144}
+{"converged_action_count": 0, "demos": 2, "elapsed": 0.314587, "iteration": 2, "probes": 2, "vs_n_pre": 30333207552, "vs_total": 8783666091072}
+{"converged_action_count": 0, "demos": 3, "elapsed": 0.609859, "iteration": 3, "probes": 3, "vs_n_pre": 30333076480, "vs_total": 8783379436608}
+{"converged_action_count": 0, "demos": 4, "elapsed": 0.866051, "iteration": 4, "probes": 4, "vs_n_pre": 13153468928, "vs_total": 3768360575040}
+{"converged_action_count": 0, "demos": 5, "elapsed": 1.140818, "iteration": 5, "probes": 5, "vs_n_pre": 13153460736, "vs_total": 3768359911488}
+{"converged_action_count": 0, "demos": 6, "elapsed": 1.396313, "iteration": 6, "probes": 6, "vs_n_pre": 13136691712, "vs_total": 3767930593344}
+{"converged_action_count": 0, "demos": 7, "elapsed": 1.720687, "iteration": 7, "probes": 7, "vs_n_pre": 13136683520, "vs_total": 3767929929792}
+{"converged_action_count": 0, "demos": 8, "elapsed": 2.051341, "iteration": 8, "probes": 8, "vs_n_pre": 13119914496, "vs_total": 3767500611648}
+{"converged_action_count": 0, "demos": 9, "elapsed": 2.453604, "iteration": 9, "probes": 9, "vs_n_pre": 13119906304, "vs_total": 3767499948096}
+{"converged_action_count": 0, "demos": 10, "elapsed": 2.861835, "iteration": 10, "probes": 10, "vs_n_pre": 13103137280, "vs_total": 3767070629952}
+{"converged_action_count": 0, "demos": 12, "elapsed": 3.348668, "iteration": 11, "probes": 12, "vs_n_pre": 13036036608, "vs_total": 3765350711360}
+{"converged_action_count": 0, "demos": 13, "elapsed": 3.906345, "iteration": 12, "probes": 14, "vs_n_pre": 151249920, "vs_total": 3871629632}
+{"converged_action_count": 0, "demos": 13, "elapsed": 31.330959, "iteration": 13, "probes": 16, "vs_n_pre": 151249920, "vs_total": 3871629632}

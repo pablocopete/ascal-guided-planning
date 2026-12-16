@@ -1,0 +1,16 @@
+stamp=greedy_0725
+utc_start=2026-07-24T23:23:08Z
+arms=greedy
+suites=dmvp olam
+tiers=sound,border,complete
+tasks=180
+max_jobs=4
+time_limit_s=3600
+hard_limit_s=3720
+memcap_gib=8
+border_export=single
+keep_sound=1
+pythonhashseed=0
+python=Python 3.11.15
+git_head=
+git_dirty=0

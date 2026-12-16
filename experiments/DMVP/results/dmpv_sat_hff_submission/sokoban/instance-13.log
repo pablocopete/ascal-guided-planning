@@ -1,0 +1,21 @@
+# argv: ['<repo>/experiments/DMVP/scripts/loop_ascal_cascade.py', '--domain', 'sokoban', '--problem', 'instances/instance-13.pddl', '--benchmarks-root', '<repo>/benchmarks_olam/suite_light', '--results-root', '<repo>/experiments/DMVP/results/greedy_0725/greedy/olam', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--tiers', 'sound,border,complete', '--terminate-on', 'first-goal', '--track-version-space']
+# log_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/olam/sokoban/instance-13.log
+# start_utc: 2026-07-25T08:55:08Z
+Loaded: domain.pddl + instance-13.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_mode": "hff", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "first-goal", "tier_backoff": true, "tiers": ["sound", "border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[timing] initial UP export (sound): 0.0001s  |  inject: 0.0000s
+Planning actions (sound): 0
+[demos_processed] {"negative_total": 65, "per_action": {"move": {"negative": 6, "positive": 0}, "push": {"negative": 59, "positive": 0}}, "positive_total": 0, "repeated_skipped": 0}
+[sound_complete_convergence] {"domain_action_count": 2, "converged_action_count": 0, "per_action": {"move": {"converged": false, "n_pre_interval": 2560, "n_eff_proxy": 256, "total": 65610}, "push": {"converged": false, "n_pre_interval": 671088640, "n_eff_proxy": 262144, "total": 991796451840}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {"sound": 64}, "exports": {"border": 65, "sound": 1}, "solve_calls": {"border": 65, "sound": 1}, "unsat": {"sound": 1}}
+[interactions] {"gt_action_attempts": 65}
+# version_space_history_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/olam/sokoban/instance-13.vshist.jsonl (66 samples)
+[timing] {"export_sec": 2.4438, "learn_sec": 0.0606, "rollout_sec": 0.1007, "solve_sec": 3615.581}
+[sound model post-loop] plan_found=False goal_on_gt=False
+[online loop] wall 3618.312s  (outer iterations=65, stop_reason='timeout', goal_reached=False)
+[stop] timeout: soft time limit (3600s) reached without goal
+[timing summary] total plan_model_export=2.444s  total plan_solve=3615.581s  avg plan_model_export/iter=0.038s  avg plan_solve/iter=55.624s
+[summary] {'plan_found': 65, 'plan_found_sound': 0, 'plan_found_border': 65, 'plan_found_complete': 0, 'plan_verified': 0, 'plan_spurious': 65, 'no_plan': 0} learn_steps 65 exported_UP_actions_end 0 (started 0)
+[version_space_final] {"all_exact": false, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 2, "exact_total": 991796517450, "n_pre": 671091200, "upper_bound_total": 175921861099520}
+# end_utc: 2026-07-25T09:55:26Z

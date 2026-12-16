@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "ascal-guided-planning"
+type: software
+license: GPL-3.0-or-later
+repository-code: "https://github.com/pablocopete/ascal-guided-planning"
+authors:
+  - family-names: Copete
+    given-names: Pablo
+  - family-names: Aineto
+    given-names: Diego
+  - family-names: Onaindia
+    given-names: Eva
+  - family-names: Scala
+    given-names: Enrico
+preferred-citation:
+  type: conference-paper
+  title: "Planning while Learning with Anytime Sound and Complete Models"
+  authors:
+    - family-names: Copete
+      given-names: Pablo
+    - family-names: Aineto
+      given-names: Diego
+    - family-names: Onaindia
+      given-names: Eva
+    - family-names: Scala
+      given-names: Enrico
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027

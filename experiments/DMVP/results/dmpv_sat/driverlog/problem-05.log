@@ -1,0 +1,23 @@
+# argv: ['<repo>/experiments/DMVP/scripts/loop_ascal_cascade.py', '--domain', 'driverlog', '--problem', 'problems/problem-05.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/DMVP/results/dmpv_sat', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--tiers', 'sound,border,complete', '--terminate-on', 'first-goal', '--track-version-space', '--fd-mode', 'lama-first']
+# log_file: <repo>/experiments/DMVP/results/dmpv_sat/driverlog/problem-05.log
+# start_utc: 2026-10-31T08:01:45Z
+Loaded: domain.pddl + problem-05.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_alias": "lama-first", "fast_downward_alias_expansion": ["--search", "let(hlm, landmark_sum(lm_factory=lm_reasonable_orders_hps(lm_rhw()),transform=adapt_costs(one),pref=false),let(hff, ff(transform=adapt_costs(one)),lazy_greedy([hff,hlm],preferred=[hff,hlm],\n                               cost_type=one,reopen_closed=false)))"], "fast_downward_version": "24.06+", "fd_mode": "lama-first", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_engine_certify": null, "fd_mode": "lama-first", "fd_mode_certify": null, "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "first-goal", "tier_backoff": true, "tiers": ["sound", "border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[timing] initial UP export (sound): 0.0001s  |  inject: 0.0000s
+Planning actions (sound): 0
+[demos_processed] {"negative_total": 42, "per_action": {"board_truck": {"negative": 6, "positive": 2}, "disembark_truck": {"negative": 5, "positive": 2}, "drive_truck": {"negative": 20, "positive": 6}, "load_truck": {"negative": 2, "positive": 3}, "unload_truck": {"negative": 7, "positive": 2}, "walk": {"negative": 2, "positive": 2}}, "positive_total": 17, "repeated_skipped": 32}
+[sound_complete_convergence] {"domain_action_count": 6, "converged_action_count": 0, "per_action": {"load_truck": {"converged": false, "n_pre_interval": 6, "n_eff_proxy": 2, "total": 8}, "unload_truck": {"converged": false, "n_pre_interval": 5, "n_eff_proxy": 4, "total": 7}, "board_truck": {"converged": false, "n_pre_interval": 4, "n_eff_proxy": 2, "total": 4}, "disembark_truck": {"converged": false, "n_pre_interval": 6, "n_eff_proxy": 2, "total": 6}, "drive_truck": {"converged": false, "n_pre_interval": 390, "n_eff_proxy": 16, "total": 1470}, "walk": {"converged": false, "n_pre_interval": 30, "n_eff_proxy": 1, "total": 30}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {"sound": 36}, "certify_heuristic": null, "exports": {"border": 43, "sound": 8}, "refused": {"sound": 7}, "solve_calls": {"border": 43, "sound": 8}, "unsat": {}}
+[interactions] {"gt_action_attempts": 91}
+# version_space_history_file: <repo>/experiments/DMVP/results/dmpv_sat/driverlog/problem-05.vshist.jsonl (45 samples)
+[timing] {"export_sec": 0.3145, "learn_sec": 0.0046, "rollout_sec": 0.0202, "solve_sec": 8.4849}
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 8.989s  (outer iterations=44, stop_reason='goal', goal_reached=True)
+[stop] goal: GT state after full simulated plan satisfies PDDL goals
+[timing summary] total plan_model_export=0.315s  total plan_solve=8.485s  avg plan_model_export/iter=0.007s  avg plan_solve/iter=0.193s
+[summary] {'plan_found': 44, 'plan_found_sound': 1, 'plan_found_border': 43, 'plan_found_complete': 0, 'plan_verified': 1, 'plan_spurious': 43, 'no_plan': 0} learn_steps 59 exported_UP_actions_end 6 (started 0)
+[plan_validation] {"plan_length": 7, "plan_source": "sound", "reason": "ok", "steps": 7, "valid": true}
+[version_space_final] {"all_exact": true, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 6, "exact_total": 1525, "n_pre": 441, "upper_bound_total": 6322}
+[plan_file] problem-05.plan (7 steps)
+# end_utc: 2026-10-31T08:01:54Z

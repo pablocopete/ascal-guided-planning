@@ -1,0 +1,15 @@
+{"converged_action_count": 0, "demos": 0, "elapsed": 2.4e-05, "iteration": 0, "probes": 0, "vs_n_pre": 4096, "vs_total": 104976}
+{"converged_action_count": 0, "demos": 1, "elapsed": 0.159252, "iteration": 1, "probes": 1, "vs_n_pre": 4032, "vs_total": 99792}
+{"converged_action_count": 0, "demos": 2, "elapsed": 0.372376, "iteration": 2, "probes": 2, "vs_n_pre": 3972, "vs_total": 95184}
+{"converged_action_count": 0, "demos": 3, "elapsed": 0.493874, "iteration": 3, "probes": 3, "vs_n_pre": 3072, "vs_total": 69984}
+{"converged_action_count": 0, "demos": 4, "elapsed": 0.628678, "iteration": 4, "probes": 4, "vs_n_pre": 2560, "vs_total": 65610}
+{"converged_action_count": 0, "demos": 5, "elapsed": 0.776371, "iteration": 5, "probes": 5, "vs_n_pre": 2560, "vs_total": 65610}
+{"converged_action_count": 0, "demos": 6, "elapsed": 0.914287, "iteration": 6, "probes": 6, "vs_n_pre": 2560, "vs_total": 65610}
+{"converged_action_count": 0, "demos": 7, "elapsed": 1.052723, "iteration": 7, "probes": 7, "vs_n_pre": 2560, "vs_total": 65610}
+{"converged_action_count": 0, "demos": 8, "elapsed": 1.408914, "iteration": 8, "probes": 8, "vs_n_pre": 3795, "vs_total": 85872}
+{"converged_action_count": 0, "demos": 9, "elapsed": 1.643055, "iteration": 9, "probes": 9, "vs_n_pre": 3779, "vs_total": 85296}
+{"converged_action_count": 0, "demos": 10, "elapsed": 1.794731, "iteration": 10, "probes": 10, "vs_n_pre": 3776, "vs_total": 85248}
+{"converged_action_count": 0, "demos": 11, "elapsed": 1.946304, "iteration": 11, "probes": 11, "vs_n_pre": 3752, "vs_total": 83952}
+{"converged_action_count": 0, "demos": 12, "elapsed": 2.080356, "iteration": 12, "probes": 12, "vs_n_pre": 3740, "vs_total": 83520}
+{"converged_action_count": 0, "demos": 13, "elapsed": 2.198929, "iteration": 13, "probes": 13, "vs_n_pre": 3716, "vs_total": 82224}
+{"converged_action_count": 0, "demos": 16, "elapsed": 2.315258, "iteration": 14, "probes": 16, "vs_n_pre": 12, "vs_total": 12}

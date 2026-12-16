@@ -1,0 +1,23 @@
+# argv: ['<repo>/experiments/DMVP/scripts/loop_ascal_cascade.py', '--domain', 'floortile', '--problem', 'problems/instance-15.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/DMVP/results/dmpv_sat', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--tiers', 'sound,border,complete', '--terminate-on', 'first-goal', '--track-version-space', '--fd-mode', 'lama-first']
+# log_file: <repo>/experiments/DMVP/results/dmpv_sat/floortile/instance-15.log
+# start_utc: 2026-10-30T17:15:04Z
+Loaded: domain.pddl + instance-15.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_alias": "lama-first", "fast_downward_alias_expansion": ["--search", "let(hlm, landmark_sum(lm_factory=lm_reasonable_orders_hps(lm_rhw()),transform=adapt_costs(one),pref=false),let(hff, ff(transform=adapt_costs(one)),lazy_greedy([hff,hlm],preferred=[hff,hlm],\n                               cost_type=one,reopen_closed=false)))"], "fast_downward_version": "24.06+", "fd_mode": "lama-first", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_engine_certify": null, "fd_mode": "lama-first", "fd_mode_certify": null, "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "first-goal", "tier_backoff": true, "tiers": ["sound", "border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[timing] initial UP export (sound): 0.0002s  |  inject: 0.0000s
+Planning actions (sound): 0
+[demos_processed] {"negative_total": 65, "per_action": {"move-down": {"negative": 13, "positive": 0}, "move-left": {"negative": 13, "positive": 0}, "move-right": {"negative": 12, "positive": 0}, "move-up": {"negative": 4, "positive": 15}, "paint-down": {"negative": 16, "positive": 15}, "paint-up": {"negative": 7, "positive": 1}}, "positive_total": 31, "repeated_skipped": 30}
+[sound_complete_convergence] {"domain_action_count": 7, "converged_action_count": 0, "per_action": {"change-color": {"converged": false, "n_pre_interval": 1024, "n_eff_proxy": 16, "total": 5184}, "paint-up": {"converged": false, "n_pre_interval": 61440, "n_eff_proxy": 32, "total": 304128}, "paint-down": {"converged": false, "n_pre_interval": 70656, "n_eff_proxy": 32, "total": 377856}, "move-up": {"converged": false, "n_pre_interval": 1536, "n_eff_proxy": 1, "total": 1536}, "move-down": {"converged": false, "n_pre_interval": 50331648, "n_eff_proxy": 256, "total": 1289945088}, "move-right": {"converged": false, "n_pre_interval": 50331648, "n_eff_proxy": 256, "total": 1289945088}, "move-left": {"converged": false, "n_pre_interval": 50331648, "n_eff_proxy": 256, "total": 1289945088}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {"sound": 62}, "certify_heuristic": null, "exports": {"border": 65, "sound": 4}, "refused": {"sound": 3}, "solve_calls": {"border": 65, "sound": 4}, "unsat": {}}
+[interactions] {"gt_action_attempts": 126}
+# version_space_history_file: <repo>/experiments/DMVP/results/dmpv_sat/floortile/instance-15.vshist.jsonl (67 samples)
+[timing] {"export_sec": 1.4986, "learn_sec": 0.0236, "rollout_sec": 0.2251, "solve_sec": 236.4875}
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 238.655s  (outer iterations=66, stop_reason='goal', goal_reached=True)
+[stop] goal: GT state after full simulated plan satisfies PDDL goals
+[timing summary] total plan_model_export=1.499s  total plan_solve=236.488s  avg plan_model_export/iter=0.023s  avg plan_solve/iter=3.583s
+[summary] {'plan_found': 66, 'plan_found_sound': 1, 'plan_found_border': 65, 'plan_found_complete': 0, 'plan_verified': 1, 'plan_spurious': 65, 'no_plan': 0} learn_steps 96 exported_UP_actions_end 3 (started 0)
+[plan_validation] {"plan_length": 30, "plan_source": "sound", "reason": "ok", "steps": 30, "valid": true}
+[version_space_final] {"all_exact": false, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 7, "exact_total": 3870523968, "n_pre": 151129600, "upper_bound_total": 38658950656}
+[plan_file] instance-15.plan (30 steps)
+# end_utc: 2026-10-30T17:19:02Z

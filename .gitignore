@@ -1,10 +1,7 @@
 __pycache__/
 *.py[cod]
-*.pyo
 .pytest_cache/
 *.egg-info/
-dist/
-build/
 .ipynb_checkpoints/
-*.pyc
-/documentation
+# reruns from experiments/launchers/run_arm.sh
+experiments/*_rerun/

@@ -1,0 +1,93 @@
+[
+  {
+    "action": "switch_on",
+    "params": [
+      "instrument4",
+      "satellite1"
+    ]
+  },
+  {
+    "action": "calibrate",
+    "params": [
+      "satellite1",
+      "instrument4",
+      "groundstation1"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "phenomenon6",
+      "groundstation1"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite1",
+      "phenomenon6",
+      "instrument4",
+      "infrared2"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "star5",
+      "phenomenon6"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite1",
+      "star5",
+      "instrument4",
+      "infrared0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "planet4",
+      "star5"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite1",
+      "planet4",
+      "instrument4",
+      "infrared0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "phenomenon7",
+      "planet4"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite1",
+      "phenomenon7",
+      "instrument4",
+      "infrared2"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "planet4",
+      "star5"
+    ]
+  }
+]

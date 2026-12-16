@@ -3,13 +3,13 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-# No Python package to ship; this project is scripts + benchmarks + notebooks.
+# No Python package to ship; this project is scripts + benchmarks + results.
 packages = []
 
 [project]
-name = "keps"
+name = "ascal-guided-planning"
 version = "1.0.0"
-description = "Experiment code and results for KEPS 2026: Planning while Learning with Anytime Sound and Complete Models."
+description = "Code, benchmarks and results for \"Planning while Learning with Anytime Sound and Complete Models\" (AAAI-27)."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "GPL-3.0-or-later" }
@@ -25,19 +25,14 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
 ]
 dependencies = [
-    "ascal @ git+https://github.com/pablocopete/ascal.git@9cef5308e8fd65b2368bbc5f371d983a3c0c87c8",
+    # Must match environment.yml; a divergent pin here silently reproduces a
+    # different learner than the one behind the reported numbers.
+    "ascal==0.2.0",
     "numpy>=1.24",
     "matplotlib>=3.7",
     "unified-planning>=1.3.0",
     "up-fast-downward",
 ]
 
-[project.optional-dependencies]
-notebook = [
-    "jupyter",
-    "ipykernel",
-    "nbconvert",
-]
-
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["experiments/tests"]

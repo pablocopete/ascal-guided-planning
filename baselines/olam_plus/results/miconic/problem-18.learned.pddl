@@ -1,0 +1,30 @@
+(define (domain mixed_f8_p4_u0_v0_d0_a0_n0_a0_b0_n0_f0_problem_problem_problem-domain-domain)
+ (:requirements :strips :typing)
+ (:types passenger floor)
+ (:predicates 
+             (origin ?person - passenger ?floor - floor)
+             (destin ?person - passenger ?floor - floor)
+             (above ?floor1 - floor ?floor2 - floor)
+             (boarded ?person - passenger)
+             (not_boarded ?person - passenger)
+             (served ?person - passenger)
+             (not_served ?person - passenger)
+             (lift_at ?floor - floor)
+ )
+ (:action board
+  :parameters ( ?param_1 - floor ?param_2 - passenger)
+  :precondition (and (lift_at ?param_1) (origin ?param_2 ?param_1))
+  :effect (and (boarded ?param_2) ))
+ (:action depart
+  :parameters ( ?param_1 - floor ?param_2 - passenger)
+  :precondition (and (boarded ?param_2) (destin ?param_2 ?param_1) (lift_at ?param_1))
+  :effect (and (served ?param_2) (not (boarded ?param_2)) ))
+ (:action up
+  :parameters ( ?param_1 - floor ?param_2_0 - floor)
+  :precondition (and (above ?param_1 ?param_2_0) (lift_at ?param_1))
+  :effect (and (lift_at ?param_2_0) (not (lift_at ?param_1)) ))
+ (:action down
+  :parameters ( ?param_1 - floor ?param_2_0 - floor)
+  :precondition (and (above ?param_2_0 ?param_1) (lift_at ?param_1))
+  :effect (and (lift_at ?param_2_0) (not (lift_at ?param_1)) ))
+)

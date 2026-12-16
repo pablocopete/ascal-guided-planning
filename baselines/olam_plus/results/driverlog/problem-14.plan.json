@@ -1,0 +1,138 @@
+[
+ {
+  "action": "board_truck",
+  "params": [
+   "driver2",
+   "truck2",
+   "s2"
+  ]
+ },
+ {
+  "action": "drive_truck",
+  "params": [
+   "truck2",
+   "s2",
+   "s3",
+   "driver2"
+  ]
+ },
+ {
+  "action": "load_truck",
+  "params": [
+   "package2",
+   "truck2",
+   "s3"
+  ]
+ },
+ {
+  "action": "board_truck",
+  "params": [
+   "driver1",
+   "truck1",
+   "s1"
+  ]
+ },
+ {
+  "action": "drive_truck",
+  "params": [
+   "truck1",
+   "s1",
+   "s0",
+   "driver1"
+  ]
+ },
+ {
+  "action": "drive_truck",
+  "params": [
+   "truck2",
+   "s3",
+   "s2",
+   "driver2"
+  ]
+ },
+ {
+  "action": "drive_truck",
+  "params": [
+   "truck2",
+   "s2",
+   "s1",
+   "driver2"
+  ]
+ },
+ {
+  "action": "load_truck",
+  "params": [
+   "package3",
+   "truck2",
+   "s1"
+  ]
+ },
+ {
+  "action": "drive_truck",
+  "params": [
+   "truck2",
+   "s1",
+   "s0",
+   "driver2"
+  ]
+ },
+ {
+  "action": "unload_truck",
+  "params": [
+   "package2",
+   "truck2",
+   "s0"
+  ]
+ },
+ {
+  "action": "load_truck",
+  "params": [
+   "package1",
+   "truck2",
+   "s0"
+  ]
+ },
+ {
+  "action": "drive_truck",
+  "params": [
+   "truck2",
+   "s0",
+   "s1",
+   "driver2"
+  ]
+ },
+ {
+  "action": "drive_truck",
+  "params": [
+   "truck2",
+   "s1",
+   "s2",
+   "driver2"
+  ]
+ },
+ {
+  "action": "unload_truck",
+  "params": [
+   "package3",
+   "truck2",
+   "s2"
+  ]
+ },
+ {
+  "action": "drive_truck",
+  "params": [
+   "truck2",
+   "s2",
+   "s3",
+   "driver2"
+  ]
+ },
+ {
+  "action": "unload_truck",
+  "params": [
+   "package1",
+   "truck2",
+   "s3"
+  ]
+ }
+]

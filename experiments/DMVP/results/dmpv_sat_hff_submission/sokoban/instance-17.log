@@ -1,0 +1,8 @@
+# argv: ['<repo>/experiments/DMVP/scripts/loop_ascal_cascade.py', '--domain', 'sokoban', '--problem', 'instances/instance-17.pddl', '--benchmarks-root', '<repo>/benchmarks_olam/suite_light', '--results-root', '<repo>/experiments/DMVP/results/greedy_0725/greedy/olam', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--tiers', 'sound,border,complete', '--terminate-on', 'first-goal', '--track-version-space']
+# log_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/olam/sokoban/instance-17.log
+# start_utc: 2026-07-25T09:55:27Z
+Loaded: domain.pddl + instance-17.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_mode": "hff", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "first-goal", "tier_backoff": true, "tiers": ["sound", "border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[timing] initial UP export (sound): 0.0001s  |  inject: 0.0000s
+Planning actions (sound): 0

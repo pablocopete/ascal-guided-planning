@@ -1,0 +1,101 @@
+[
+ {
+  "action": "switch_on",
+  "params": [
+   "instrument7",
+   "satellite3"
+  ]
+ },
+ {
+  "action": "calibrate",
+  "params": [
+   "satellite3",
+   "instrument7",
+   "star3"
+  ]
+ },
+ {
+  "action": "turn_to",
+  "params": [
+   "satellite3",
+   "planet5",
+   "star3"
+  ]
+ },
+ {
+  "action": "take_image",
+  "params": [
+   "satellite3",
+   "planet5",
+   "instrument7",
+   "image2"
+  ]
+ },
+ {
+  "action": "turn_to",
+  "params": [
+   "satellite3",
+   "planet6",
+   "planet5"
+  ]
+ },
+ {
+  "action": "take_image",
+  "params": [
+   "satellite3",
+   "planet6",
+   "instrument7",
+   "image2"
+  ]
+ },
+ {
+  "action": "turn_to",
+  "params": [
+   "satellite3",
+   "star4",
+   "planet6"
+  ]
+ },
+ {
+  "action": "take_image",
+  "params": [
+   "satellite3",
+   "star4",
+   "instrument7",
+   "image2"
+  ]
+ },
+ {
+  "action": "turn_to",
+  "params": [
+   "satellite3",
+   "star7",
+   "star4"
+  ]
+ },
+ {
+  "action": "take_image",
+  "params": [
+   "satellite3",
+   "star7",
+   "instrument7",
+   "infrared1"
+  ]
+ },
+ {
+  "action": "turn_to",
+  "params": [
+   "satellite2",
+   "star0",
+   "planet5"
+  ]
+ },
+ {
+  "action": "turn_to",
+  "params": [
+   "satellite0",
+   "star0",
+   "star1"
+  ]
+ }
+]

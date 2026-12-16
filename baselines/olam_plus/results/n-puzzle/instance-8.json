@@ -1,0 +1,28 @@
+{
+ "domain": "n-puzzle",
+ "problem": "instance-8",
+ "final_planner": "lama-first",
+ "solved": true,
+ "interactions": 4,
+ "interactions_failed": 3,
+ "restarts_used": 0,
+ "wall_sec": 0.335,
+ "final_stop": "converged",
+ "plan_length": 9,
+ "segments": [
+  {
+   "segment": 0,
+   "stop": "converged",
+   "interactions": 4,
+   "failed": 3,
+   "learned_operators": 1,
+   "learn_sec": 0.155,
+   "plan_sec": 0.173,
+   "plan_found": true,
+   "plan_length": 9,
+   "gt_valid": true,
+   "planner_status": "SOLVED_SATISFICING",
+   "dummy_effect_ops": []
+  }
+ ]
+}

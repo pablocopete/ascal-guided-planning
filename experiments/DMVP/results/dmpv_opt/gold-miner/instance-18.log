@@ -1,0 +1,22 @@
+# argv: ['<repo>/experiments/ModelBased/scripts/loop_ascal_cascade.py', '--domain', 'gold-miner', '--problem', 'problems/instance-18.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/olam', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--fd-mode-certify', 'lmcut', '--tiers', 'border,complete', '--terminate-on', 'hybrid-optimal', '--track-version-space']
+# log_file: <repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/olam/gold-miner/instance-18.log
+# start_utc: 2026-07-27T00:05:40Z
+Loaded: domain.pddl + instance-18.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_engine_certify": "fast-downward-opt", "fd_mode": "hff", "fd_mode_certify": "lmcut", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "hybrid-optimal", "tier_backoff": true, "tiers": ["border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[planner_config_certify] {"ascal_version": "0.2.0", "engine": "fast-downward-opt", "fast_downward_search_config": "astar(lmcut())", "fast_downward_version": "24.06+", "fd_mode": "lmcut", "optimality_guarantee": "optimal", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[timing] initial UP export (sound): 0.0002s  |  inject: 0.0000s
+Planning actions (sound): 0
+[demos_processed] {"negative_total": 88, "per_action": {"detonate-bomb": {"negative": 30, "positive": 0}, "fire-laser": {"negative": 13, "positive": 1}, "move": {"negative": 26, "positive": 0}, "pick-gold": {"negative": 6, "positive": 0}, "pickup-bomb": {"negative": 6, "positive": 0}, "pickup-laser": {"negative": 2, "positive": 1}, "putdown-laser": {"negative": 5, "positive": 1}}, "positive_total": 3, "repeated_skipped": 44}
+[sound_complete_convergence] {"domain_action_count": 7, "converged_action_count": 0, "per_action": {"move": {"converged": false, "n_pre_interval": 824633720832, "n_eff_proxy": 4294967296, "total": 355779876259553472}, "pickup-laser": {"converged": false, "n_pre_interval": 1728, "n_eff_proxy": 128, "total": 25488}, "pickup-bomb": {"converged": false, "n_pre_interval": 3145728, "n_eff_proxy": 1048576, "total": 10460353203}, "putdown-laser": {"converged": false, "n_pre_interval": 1232, "n_eff_proxy": 128, "total": 13986}, "detonate-bomb": {"converged": false, "n_pre_interval": 824633720832, "n_eff_proxy": 4294967296, "total": 355779876259553472}, "fire-laser": {"converged": false, "n_pre_interval": 888832, "n_eff_proxy": 16384, "total": 196375104}, "pick-gold": {"converged": false, "n_pre_interval": 3145728, "n_eff_proxy": 1048576, "total": 10460353203}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {}, "exports": {"border": 91, "sound": 1}, "solve_calls": {"border": 91}, "unsat": {}}
+[interactions] {"gt_action_attempts": 135}
+# version_space_history_file: <repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/olam/gold-miner/instance-18.vshist.jsonl (92 samples)
+[timing] {"export_sec": 14.5028, "learn_sec": 0.1082, "rollout_sec": 0.1061, "solve_sec": 3618.101}
+[sound model post-loop] plan_found=False goal_on_gt=False
+[online loop] wall 3633.914s  (outer iterations=91, stop_reason='timeout', goal_reached=False)
+[stop] timeout: soft time limit (3600s) reached without goal
+[timing summary] total plan_model_export=14.503s  total plan_solve=3618.101s  avg plan_model_export/iter=0.159s  avg plan_solve/iter=39.759s
+[summary] {'plan_found': 91, 'plan_found_sound': 0, 'plan_found_border': 91, 'plan_found_complete': 0, 'plan_verified': 3, 'plan_spurious': 88, 'no_plan': 0} learn_steps 91 exported_UP_actions_end 3 (started 0)
+[version_space_final] {"all_exact": false, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 7, "exact_total": 711559773636227928, "n_pre": 1649274624912, "upper_bound_total": 7083549730916100589568}
+# end_utc: 2026-07-27T01:06:14Z

@@ -1,0 +1,40 @@
+# argv: ['<repo>/experiments/ModelBased/scripts/run_blind_attempt_all.py', '--domain', 'n-puzzle', '--problem', 'problems/instance-15.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/ModelBased/results/blind_attempt_all_mem8_0726/count', '--attempt-mode', 'count', '--max-expansions', '0', '--max-wall-sec', '3600', '--mem-limit-gb', '8']
+# log_file: <repo>/experiments/ModelBased/results/blind_attempt_all_mem8_0726/count/n-puzzle/instance-15.log
+# start_utc: 2026-07-26T23:52:51.737Z
+method: blind_ucs_attempt_all attempt_mode=count max_expansions=unlimited max_wall_sec=3600.0 mem_limit_gb=8.0
+mem_limit: RLIMIT_AS = 8589934592 bytes (8.0 GiB)
+domain_file: <repo>/benchmarks/n-puzzle/domain.pddl
+problem_file: <repo>/benchmarks/n-puzzle/problems/instance-15.pddl
+Loaded: domain.pddl + instance-15.pddl
+
+[ucs]
+{
+  "outcome": "SOLVED",
+  "wall_time_sec": 7.20254435390234,
+  "max_expansions": 0,
+  "max_wall_sec": 3600.0,
+  "metric": "none_implicit_unit_cost",
+  "applicability": "attempt-all",
+  "attempt_mode": "count",
+  "n_ground_actions": 4624,
+  "expansions": 16,
+  "gt_action_attempts": 73984,
+  "attempts_applicable": 31,
+  "attempts_failed": 73953,
+  "optimal_cost": 16.0,
+  "iterations": 17,
+  "nodes_generated": 17
+}
+
+[gt_replay]
+{
+  "executable": true,
+  "goal_reached": true,
+  "steps_executed": 16,
+  "reason": null
+}
+
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 7.203s  (outer iterations=0, stop_reason='ucs', goal_reached=True)
+[stop] ucs: outcome='SOLVED' executable=True reason=None
+# end_utc: 2026-07-26T23:52:59.104Z

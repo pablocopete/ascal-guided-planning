@@ -1,0 +1,25 @@
+# argv: ['<repo>/experiments/ModelBased/scripts/loop_ascal_cascade.py', '--domain', 'driverlog', '--problem', 'problems/problem-05.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/dmvp', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--fd-mode-certify', 'lmcut', '--tiers', 'border,complete', '--terminate-on', 'hybrid-optimal', '--track-version-space']
+# log_file: <repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/dmvp/driverlog/problem-05.log
+# start_utc: 2026-07-26T18:18:39Z
+Loaded: domain.pddl + problem-05.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_engine_certify": "fast-downward-opt", "fd_mode": "hff", "fd_mode_certify": "lmcut", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "hybrid-optimal", "tier_backoff": true, "tiers": ["border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[planner_config_certify] {"ascal_version": "0.2.0", "engine": "fast-downward-opt", "fast_downward_search_config": "astar(lmcut())", "fast_downward_version": "24.06+", "fd_mode": "lmcut", "optimality_guarantee": "optimal", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[timing] initial UP export (sound): 0.0001s  |  inject: 0.0000s
+Planning actions (sound): 0
+[hybrid_stage] switch explore -> certify at iter 46 (explore incumbent plan_source=border)
+[demos_processed] {"negative_total": 45, "per_action": {"board_truck": {"negative": 6, "positive": 2}, "disembark_truck": {"negative": 5, "positive": 2}, "drive_truck": {"negative": 20, "positive": 6}, "load_truck": {"negative": 4, "positive": 3}, "unload_truck": {"negative": 8, "positive": 2}, "walk": {"negative": 2, "positive": 2}}, "positive_total": 17, "repeated_skipped": 48}
+[sound_complete_convergence] {"domain_action_count": 6, "converged_action_count": 0, "per_action": {"load_truck": {"converged": false, "n_pre_interval": 2, "n_eff_proxy": 2, "total": 2}, "unload_truck": {"converged": false, "n_pre_interval": 2, "n_eff_proxy": 2, "total": 2}, "board_truck": {"converged": false, "n_pre_interval": 4, "n_eff_proxy": 2, "total": 4}, "disembark_truck": {"converged": false, "n_pre_interval": 6, "n_eff_proxy": 2, "total": 6}, "drive_truck": {"converged": false, "n_pre_interval": 390, "n_eff_proxy": 16, "total": 1470}, "walk": {"converged": false, "n_pre_interval": 30, "n_eff_proxy": 1, "total": 30}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {}, "exports": {"border": 47, "complete": 1, "sound": 1}, "solve_calls": {"border": 47, "complete": 1}, "unsat": {}}
+[interactions] {"gt_action_attempts": 110}
+# version_space_history_file: <repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/dmvp/driverlog/problem-05.vshist.jsonl (49 samples)
+[timing] {"export_sec": 0.3267, "learn_sec": 0.0046, "rollout_sec": 0.0241, "solve_sec": 8.3524}
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 8.879s  (outer iterations=48, stop_reason='goal', goal_reached=True)
+[stop] goal: GT state after full simulated plan satisfies PDDL goals
+[timing summary] total plan_model_export=0.327s  total plan_solve=8.352s  avg plan_model_export/iter=0.007s  avg plan_solve/iter=0.174s
+[summary] {'plan_found': 48, 'plan_found_sound': 0, 'plan_found_border': 47, 'plan_found_complete': 1, 'plan_verified': 2, 'plan_spurious': 46, 'no_plan': 0} learn_steps 62 exported_UP_actions_end 6 (started 0)
+[plan_validation] {"plan_length": 6, "plan_source": "complete", "reason": "ok", "steps": 6, "valid": true}
+[version_space_final] {"all_exact": true, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 6, "exact_total": 1514, "n_pre": 434, "upper_bound_total": 6298}
+[plan_file] problem-05.plan (6 steps)
+# end_utc: 2026-07-26T18:18:48Z

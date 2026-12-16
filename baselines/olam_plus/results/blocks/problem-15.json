@@ -1,0 +1,28 @@
+{
+ "domain": "blocks",
+ "problem": "problem-15",
+ "final_planner": "lama-first",
+ "solved": true,
+ "interactions": 26,
+ "interactions_failed": 15,
+ "restarts_used": 0,
+ "wall_sec": 2.625,
+ "final_stop": "converged",
+ "plan_length": 26,
+ "segments": [
+  {
+   "segment": 0,
+   "stop": "converged",
+   "interactions": 26,
+   "failed": 15,
+   "learned_operators": 4,
+   "learn_sec": 2.47,
+   "plan_sec": 0.143,
+   "plan_found": true,
+   "plan_length": 26,
+   "gt_valid": true,
+   "planner_status": "SOLVED_SATISFICING",
+   "dummy_effect_ops": []
+  }
+ ]
+}

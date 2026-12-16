@@ -1,0 +1,46 @@
+(define (domain gold-miner-typed-domain)
+ (:requirements :strips :typing)
+ (:types loc)
+ (:predicates 
+             (robot-at ?x - loc)
+             (bomb-at ?x - loc)
+             (laser-at ?x - loc)
+             (soft-rock-at ?x - loc)
+             (hard-rock-at ?x - loc)
+             (gold-at ?x - loc)
+             (arm-empty)
+             (holds-bomb)
+             (holds-laser)
+             (holds-gold)
+             (clear ?x - loc)
+             (connected ?x - loc ?y - loc)
+ )
+ (:action move
+  :parameters ( ?param_1 - loc ?param_2 - loc)
+  :precondition (and (clear ?param_1) (clear ?param_2) (connected ?param_1 ?param_2) (holds-laser) (robot-at ?param_1))
+  :effect (and (robot-at ?param_2) (not (robot-at ?param_1)) ))
+ (:action pickup-laser
+  :parameters ( ?param_1 - loc)
+  :precondition (and (arm-empty) (clear ?param_1) (laser-at ?param_1) (robot-at ?param_1))
+  :effect (and (holds-laser) (not (laser-at ?param_1)) (not (arm-empty)) ))
+ (:action pickup-bomb
+  :parameters ( ?param_1 - loc)
+  :precondition (and (arm-empty) (bomb-at ?param_1) (clear ?param_1) (connected ?param_1 ?param_1) (gold-at ?param_1) (hard-rock-at ?param_1) (holds-bomb) (holds-gold) (holds-laser) (laser-at ?param_1) (robot-at ?param_1) (soft-rock-at ?param_1))
+  :effect (and ))
+ (:action putdown-laser
+  :parameters ( ?param_1 - loc)
+  :precondition (and (clear ?param_1) (gold-at ?param_1) (holds-laser) (robot-at ?param_1))
+  :effect (and (laser-at ?param_1) (arm-empty) (not (holds-laser)) ))
+ (:action detonate-bomb
+  :parameters ( ?param_1 - loc ?param_2 - loc)
+  :precondition (and (arm-empty) (bomb-at ?param_1) (bomb-at ?param_2) (clear ?param_1) (clear ?param_2) (connected ?param_1 ?param_1) (connected ?param_1 ?param_2) (connected ?param_2 ?param_1) (connected ?param_2 ?param_2) (gold-at ?param_1) (gold-at ?param_2) (hard-rock-at ?param_1) (hard-rock-at ?param_2) (holds-bomb) (holds-gold) (holds-laser) (laser-at ?param_1) (laser-at ?param_2) (robot-at ?param_1) (robot-at ?param_2) (soft-rock-at ?param_1) (soft-rock-at ?param_2))
+  :effect (and ))
+ (:action fire-laser
+  :parameters ( ?param_1 - loc ?param_2 - loc)
+  :precondition (and (clear ?param_1) (connected ?param_1 ?param_2) (holds-laser) (robot-at ?param_1))
+  :effect (and (clear ?param_2) (not (soft-rock-at ?param_2)) ))
+ (:action pick-gold
+  :parameters ( ?param_1 - loc)
+  :precondition (and (arm-empty) (clear ?param_1) (gold-at ?param_1) (laser-at ?param_1) (robot-at ?param_1))
+  :effect (and (holds-gold) (not (arm-empty)) ))
+)

@@ -1,0 +1,23 @@
+# argv: ['<repo>/experiments/DMVP/scripts/loop_ascal_cascade.py', '--domain', 'sokoban', '--problem', 'problems/instance-4.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/DMVP/results/dmpv_sat', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--tiers', 'sound,border,complete', '--terminate-on', 'first-goal', '--track-version-space', '--fd-mode', 'lama-first']
+# log_file: <repo>/experiments/DMVP/results/dmpv_sat/sokoban/instance-4.log
+# start_utc: 2026-10-31T00:43:57Z
+Loaded: domain.pddl + instance-4.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_alias": "lama-first", "fast_downward_alias_expansion": ["--search", "let(hlm, landmark_sum(lm_factory=lm_reasonable_orders_hps(lm_rhw()),transform=adapt_costs(one),pref=false),let(hff, ff(transform=adapt_costs(one)),lazy_greedy([hff,hlm],preferred=[hff,hlm],\n                               cost_type=one,reopen_closed=false)))"], "fast_downward_version": "24.06+", "fd_mode": "lama-first", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_engine_certify": null, "fd_mode": "lama-first", "fd_mode_certify": null, "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "first-goal", "tier_backoff": true, "tiers": ["sound", "border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[timing] initial UP export (sound): 0.0001s  |  inject: 0.0000s
+Planning actions (sound): 0
+[demos_processed] {"negative_total": 63, "per_action": {"move": {"negative": 4, "positive": 0}, "push": {"negative": 59, "positive": 4}}, "positive_total": 4, "repeated_skipped": 1}
+[sound_complete_convergence] {"domain_action_count": 2, "converged_action_count": 0, "per_action": {"move": {"converged": false, "n_pre_interval": 2560, "n_eff_proxy": 256, "total": 65610}, "push": {"converged": false, "n_pre_interval": 10240, "n_eff_proxy": 8, "total": 34560}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {"sound": 62}, "certify_heuristic": null, "exports": {"border": 63, "sound": 2}, "refused": {"sound": 1}, "solve_calls": {"border": 63, "sound": 2}, "unsat": {}}
+[interactions] {"gt_action_attempts": 68}
+# version_space_history_file: <repo>/experiments/DMVP/results/dmpv_sat/sokoban/instance-4.vshist.jsonl (65 samples)
+[timing] {"export_sec": 2.2166, "learn_sec": 0.0503, "rollout_sec": 0.0463, "solve_sec": 178.4381}
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 180.878s  (outer iterations=64, stop_reason='goal', goal_reached=True)
+[stop] goal: GT state after full simulated plan satisfies PDDL goals
+[timing summary] total plan_model_export=2.217s  total plan_solve=178.438s  avg plan_model_export/iter=0.035s  avg plan_solve/iter=2.788s
+[summary] {'plan_found': 64, 'plan_found_sound': 1, 'plan_found_border': 63, 'plan_found_complete': 0, 'plan_verified': 1, 'plan_spurious': 63, 'no_plan': 0} learn_steps 67 exported_UP_actions_end 1 (started 0)
+[plan_validation] {"plan_length": 4, "plan_source": "sound", "reason": "ok", "steps": 4, "valid": true}
+[version_space_final] {"all_exact": false, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 2, "exact_total": 100170, "n_pre": 12800, "upper_bound_total": 737280}
+[plan_file] instance-4.plan (4 steps)
+# end_utc: 2026-10-31T00:46:58Z

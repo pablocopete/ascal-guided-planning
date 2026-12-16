@@ -1,0 +1,265 @@
+[
+  {
+    "action": "pickup-laser",
+    "params": [
+      "loc0"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc0",
+      "loc1"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc0",
+      "loc1"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc1",
+      "loc2"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc1",
+      "loc2"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc2",
+      "loc3"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc2",
+      "loc3"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc3",
+      "loc4"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc3",
+      "loc4"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc4",
+      "loc5"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc4",
+      "loc5"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc5",
+      "loc6"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc5",
+      "loc6"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc6",
+      "loc7"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc6",
+      "loc7"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc7",
+      "loc8"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc7",
+      "loc8"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc8",
+      "loc9"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc8",
+      "loc9"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc9",
+      "loc10"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc9",
+      "loc10"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc10",
+      "loc11"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc10",
+      "loc11"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc11",
+      "loc12"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc11",
+      "loc12"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc12",
+      "loc13"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc12",
+      "loc13"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc13",
+      "loc14"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc13",
+      "loc14"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc14",
+      "loc15"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc14",
+      "loc15"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc15",
+      "loc16"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc15",
+      "loc16"
+    ]
+  },
+  {
+    "action": "fire-laser",
+    "params": [
+      "loc16",
+      "loc17"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc16",
+      "loc17"
+    ]
+  },
+  {
+    "action": "move",
+    "params": [
+      "loc17",
+      "loc18"
+    ]
+  },
+  {
+    "action": "putdown-laser",
+    "params": [
+      "loc18"
+    ]
+  },
+  {
+    "action": "pick-gold",
+    "params": [
+      "loc18"
+    ]
+  }
+]

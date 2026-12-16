@@ -1,0 +1,100 @@
+[
+  {
+    "action": "up",
+    "params": [
+      "f0",
+      "f1"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f1",
+      "p1"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f1",
+      "f2"
+    ]
+  },
+  {
+    "action": "depart",
+    "params": [
+      "f2",
+      "p1"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f2",
+      "f4"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f4",
+      "p0"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f4",
+      "p2"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f4",
+      "f6"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f6",
+      "p3"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f6",
+      "f2"
+    ]
+  },
+  {
+    "action": "depart",
+    "params": [
+      "f2",
+      "p0"
+    ]
+  },
+  {
+    "action": "depart",
+    "params": [
+      "f2",
+      "p2"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f2",
+      "f3"
+    ]
+  },
+  {
+    "action": "depart",
+    "params": [
+      "f3",
+      "p3"
+    ]
+  }
+]

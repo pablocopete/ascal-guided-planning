@@ -1,0 +1,341 @@
+  [blocks/problem-03 seg 0] converged int=23 valid=True status=SOLVED_SATISFICING
+[blocks/problem-03] solved=True int=23 restarts=0 wall=1.541 
+  [blocks/problem-00 seg 0] converged int=41 valid=True status=SOLVED_SATISFICING
+[blocks/problem-00] solved=True int=41 restarts=0 wall=4.094 
+  [blocks/problem-02 seg 0] converged int=43 valid=True status=SOLVED_SATISFICING
+[blocks/problem-02] solved=True int=43 restarts=0 wall=4.462 
+  [blocks/problem-01 seg 0] converged int=55 valid=True status=SOLVED_SATISFICING
+[blocks/problem-01] solved=True int=55 restarts=0 wall=5.228 
+  [blocks/problem-05 seg 0] converged int=19 valid=True status=SOLVED_SATISFICING
+[blocks/problem-05] solved=True int=19 restarts=0 wall=1.66 
+  [blocks/problem-06 seg 0] converged int=21 valid=True status=SOLVED_SATISFICING
+[blocks/problem-06] solved=True int=21 restarts=0 wall=1.598 
+  [blocks/problem-04 seg 0] converged int=50 valid=True status=SOLVED_SATISFICING
+[blocks/problem-04] solved=True int=50 restarts=0 wall=5.104 
+  [blocks/problem-07 seg 0] converged int=21 valid=True status=SOLVED_SATISFICING
+[blocks/problem-07] solved=True int=21 restarts=0 wall=1.794 
+  [blocks/problem-08 seg 0] converged int=17 valid=True status=SOLVED_SATISFICING
+[blocks/problem-08] solved=True int=17 restarts=0 wall=1.643 
+  [blocks/problem-11 seg 0] converged int=20 valid=True status=SOLVED_SATISFICING
+[blocks/problem-11] solved=True int=20 restarts=0 wall=1.653 
+  [blocks/problem-12 seg 0] converged int=21 valid=True status=SOLVED_SATISFICING
+[blocks/problem-12] solved=True int=21 restarts=0 wall=1.622 
+  [blocks/problem-09 seg 0] converged int=53 valid=True status=SOLVED_SATISFICING
+[blocks/problem-09] solved=True int=53 restarts=0 wall=5.212 
+  [blocks/problem-10 seg 0] converged int=49 valid=True status=SOLVED_SATISFICING
+[blocks/problem-10] solved=True int=49 restarts=0 wall=4.973 
+  [blocks/problem-14 seg 0] converged int=17 valid=True status=SOLVED_SATISFICING
+[blocks/problem-14] solved=True int=17 restarts=0 wall=1.711 
+  [blocks/problem-13 seg 0] converged int=46 valid=True status=SOLVED_SATISFICING
+[blocks/problem-13] solved=True int=46 restarts=0 wall=4.738 
+  [blocks/problem-15 seg 0] converged int=26 valid=True status=SOLVED_SATISFICING
+[blocks/problem-15] solved=True int=26 restarts=0 wall=2.625 
+  [blocks/problem-17 seg 0] converged int=21 valid=True status=SOLVED_SATISFICING
+[blocks/problem-17] solved=True int=21 restarts=0 wall=1.758 
+  [blocks/problem-18 seg 0] converged int=19 valid=True status=SOLVED_SATISFICING
+[blocks/problem-18] solved=True int=19 restarts=0 wall=1.723 
+  [blocks/problem-16 seg 0] converged int=51 valid=True status=SOLVED_SATISFICING
+[blocks/problem-16] solved=True int=51 restarts=0 wall=5.227 
+  [blocks/problem-19 seg 0] converged int=18 valid=True status=SOLVED_SATISFICING
+[blocks/problem-19] solved=True int=18 restarts=0 wall=1.702 
+  [driverlog/problem-00 seg 0] converged int=28 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-00] solved=True int=28 restarts=0 wall=2.225 
+  [driverlog/problem-01 seg 0] converged int=29 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-01] solved=True int=29 restarts=0 wall=2.185 
+  [driverlog/problem-02 seg 0] converged int=28 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-02] solved=True int=28 restarts=0 wall=2.111 
+  [driverlog/problem-03 seg 0] converged int=29 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-03] solved=True int=29 restarts=0 wall=2.511 
+  [driverlog/problem-04 seg 0] converged int=23 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-04] solved=True int=23 restarts=0 wall=1.589 
+  [driverlog/problem-05 seg 0] converged int=28 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-05] solved=True int=28 restarts=0 wall=2.05 
+  [driverlog/problem-07 seg 0] converged int=25 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-07] solved=True int=25 restarts=0 wall=1.37 
+  [driverlog/problem-08 seg 0] converged int=22 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-08] solved=True int=22 restarts=0 wall=1.355 
+  [driverlog/problem-06 seg 0] converged int=29 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-06] solved=True int=29 restarts=0 wall=2.281 
+  [driverlog/problem-10 seg 0] converged int=25 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-10] solved=True int=25 restarts=0 wall=1.374 
+  [driverlog/problem-11 seg 0] converged int=22 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-11] solved=True int=22 restarts=0 wall=1.355 
+  [driverlog/problem-12 seg 0] converged int=22 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-12] solved=True int=22 restarts=0 wall=1.396 
+  [driverlog/problem-09 seg 0] converged int=30 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-09] solved=True int=30 restarts=0 wall=2.245 
+  [driverlog/problem-13 seg 0] converged int=22 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-13] solved=True int=22 restarts=0 wall=1.322 
+  [driverlog/problem-14 seg 0] converged int=22 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-14] solved=True int=22 restarts=0 wall=1.354 
+  [driverlog/problem-15 seg 0] converged int=20 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-15] solved=True int=20 restarts=0 wall=1.328 
+  [driverlog/problem-16 seg 0] converged int=22 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-16] solved=True int=22 restarts=0 wall=1.546 
+  [driverlog/problem-17 seg 0] converged int=23 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-17] solved=True int=23 restarts=0 wall=1.335 
+  [driverlog/problem-18 seg 0] converged int=22 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-18] solved=True int=22 restarts=0 wall=1.341 
+  [driverlog/problem-19 seg 0] converged int=23 valid=True status=SOLVED_SATISFICING
+[driverlog/problem-19] solved=True int=23 restarts=0 wall=1.375 
+  [miconic/problem-00 seg 0] converged int=18 valid=True status=SOLVED_SATISFICING
+[miconic/problem-00] solved=True int=18 restarts=0 wall=3.31 
+  [miconic/problem-01 seg 0] converged int=24 valid=True status=SOLVED_SATISFICING
+[miconic/problem-01] solved=True int=24 restarts=0 wall=4.077 
+  [miconic/problem-02 seg 0] converged int=24 valid=True status=SOLVED_SATISFICING
+[miconic/problem-02] solved=True int=24 restarts=0 wall=4.133 
+  [miconic/problem-03 seg 0] converged int=24 valid=True status=SOLVED_SATISFICING
+[miconic/problem-03] solved=True int=24 restarts=0 wall=4.414 
+  [miconic/problem-04 seg 0] converged int=20 valid=True status=SOLVED_SATISFICING
+[miconic/problem-04] solved=True int=20 restarts=0 wall=4.377 
+  [miconic/problem-06 seg 0] converged int=19 valid=True status=SOLVED_SATISFICING
+[miconic/problem-06] solved=True int=19 restarts=0 wall=3.529 
+  [miconic/problem-07 seg 0] converged int=18 valid=True status=SOLVED_SATISFICING
+[miconic/problem-07] solved=True int=18 restarts=0 wall=3.297 
+  [miconic/problem-05 seg 0] converged int=20 valid=True status=SOLVED_SATISFICING
+[miconic/problem-05] solved=True int=20 restarts=0 wall=4.508 
+  [miconic/problem-08 seg 0] converged int=20 valid=True status=SOLVED_SATISFICING
+[miconic/problem-08] solved=True int=20 restarts=0 wall=4.464 
+  [miconic/problem-09 seg 0] converged int=25 valid=True status=SOLVED_SATISFICING
+[miconic/problem-09] solved=True int=25 restarts=0 wall=4.312 
+  [miconic/problem-10 seg 0] converged int=24 valid=True status=SOLVED_SATISFICING
+[miconic/problem-10] solved=True int=24 restarts=0 wall=4.343 
+  [miconic/problem-11 seg 0] converged int=24 valid=True status=SOLVED_SATISFICING
+[miconic/problem-11] solved=True int=24 restarts=0 wall=4.523 
+  [miconic/problem-12 seg 0] converged int=23 valid=True status=SOLVED_SATISFICING
+[miconic/problem-12] solved=True int=23 restarts=0 wall=4.234 
+  [miconic/problem-13 seg 0] converged int=18 valid=True status=SOLVED_SATISFICING
+[miconic/problem-13] solved=True int=18 restarts=0 wall=3.158 
+  [miconic/problem-14 seg 0] converged int=18 valid=True status=SOLVED_SATISFICING
+[miconic/problem-14] solved=True int=18 restarts=0 wall=3.266 
+  [miconic/problem-15 seg 0] converged int=18 valid=True status=SOLVED_SATISFICING
+[miconic/problem-15] solved=True int=18 restarts=0 wall=3.436 
+  [miconic/problem-16 seg 0] converged int=25 valid=True status=SOLVED_SATISFICING
+[miconic/problem-16] solved=True int=25 restarts=0 wall=4.41 
+  [miconic/problem-17 seg 0] converged int=24 valid=True status=SOLVED_SATISFICING
+[miconic/problem-17] solved=True int=24 restarts=0 wall=4.151 
+  [miconic/problem-18 seg 0] converged int=24 valid=True status=SOLVED_SATISFICING
+[miconic/problem-18] solved=True int=24 restarts=0 wall=4.261 
+  [miconic/problem-19 seg 0] converged int=25 valid=True status=SOLVED_SATISFICING
+[miconic/problem-19] solved=True int=25 restarts=0 wall=4.458 
+  [satellite/problem-03 seg 0] converged int=42 valid=True status=SOLVED_SATISFICING
+[satellite/problem-03] solved=True int=42 restarts=0 wall=35.404 
+  [satellite/problem-00 seg 0] converged int=39 valid=True status=SOLVED_SATISFICING
+[satellite/problem-00] solved=True int=39 restarts=0 wall=42.108 
+  [satellite/problem-02 seg 0] converged int=28 valid=True status=SOLVED_SATISFICING
+[satellite/problem-02] solved=True int=28 restarts=0 wall=54.14 
+  [satellite/problem-04 seg 0] converged int=31 valid=True status=SOLVED_SATISFICING
+[satellite/problem-04] solved=True int=31 restarts=0 wall=44.43 
+  [satellite/problem-01 seg 0] converged int=41 valid=True status=SOLVED_SATISFICING
+[satellite/problem-01] solved=True int=41 restarts=0 wall=92.238 
+  [satellite/problem-05 seg 0] converged int=31 valid=True status=SOLVED_SATISFICING
+[satellite/problem-05] solved=True int=31 restarts=0 wall=62.03 
+  [satellite/problem-06 seg 0] converged int=38 valid=True status=SOLVED_SATISFICING
+[satellite/problem-06] solved=True int=38 restarts=0 wall=49.843 
+  [satellite/problem-08 seg 0] converged int=41 valid=True status=SOLVED_SATISFICING
+[satellite/problem-08] solved=True int=41 restarts=0 wall=38.431 
+  [satellite/problem-10 seg 0] converged int=42 valid=True status=SOLVED_SATISFICING
+[satellite/problem-10] solved=True int=42 restarts=0 wall=35.229 
+  [satellite/problem-07 seg 0] converged int=36 valid=True status=SOLVED_SATISFICING
+[satellite/problem-07] solved=True int=36 restarts=0 wall=59.929 
+  [satellite/problem-09 seg 0] converged int=35 valid=True status=SOLVED_SATISFICING
+[satellite/problem-09] solved=True int=35 restarts=0 wall=73.07 
+  [satellite/problem-11 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[satellite/problem-11] solved=True int=34 restarts=0 wall=49.725 
+  [satellite/problem-13 seg 0] converged int=39 valid=True status=SOLVED_SATISFICING
+[satellite/problem-13] solved=True int=39 restarts=0 wall=44.811 
+  [satellite/problem-12 seg 0] converged int=48 valid=True status=SOLVED_SATISFICING
+[satellite/problem-12] solved=True int=48 restarts=0 wall=47.15 
+  [satellite/problem-14 seg 0] converged int=43 valid=True status=SOLVED_SATISFICING
+[satellite/problem-14] solved=True int=43 restarts=0 wall=42.433 
+  [satellite/problem-15 seg 0] converged int=48 valid=True status=SOLVED_SATISFICING
+[satellite/problem-15] solved=True int=48 restarts=0 wall=56.187 
+  [satellite/problem-16 seg 0] converged int=36 valid=True status=SOLVED_SATISFICING
+[satellite/problem-16] solved=True int=36 restarts=0 wall=62.992 
+  [floortile/instance-1 seg 0] converged int=20 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [satellite/problem-18 seg 0] converged int=42 valid=True status=SOLVED_SATISFICING
+[satellite/problem-18] solved=True int=42 restarts=0 wall=35.185 
+  [floortile/instance-1 seg 1] converged int=17 valid=True status=SOLVED_SATISFICING
+[floortile/instance-1] solved=True int=37 restarts=1 wall=4.318 
+  [floortile/instance-2 seg 0] converged int=48 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-3 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-2 seg 1] converged int=30 valid=True status=SOLVED_SATISFICING
+[floortile/instance-2] solved=True int=78 restarts=1 wall=5.916 
+  [floortile/instance-3 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-3] solved=True int=71 restarts=1 wall=6.232 
+  [floortile/instance-4 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-5 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-4 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-4] solved=True int=71 restarts=1 wall=6.588 
+  [floortile/instance-5 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-5] solved=True int=71 restarts=1 wall=6.826 
+  [floortile/instance-6 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-7 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-6 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-6] solved=True int=71 restarts=1 wall=7.006 
+  [floortile/instance-7 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-7] solved=True int=71 restarts=1 wall=7.345 
+  [satellite/problem-17 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[satellite/problem-17] solved=True int=34 restarts=0 wall=91.898 
+  [floortile/instance-8 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-9 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-10 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-8 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-8] solved=True int=71 restarts=1 wall=7.743 
+  [floortile/instance-9 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-9] solved=True int=71 restarts=1 wall=8.065 
+  [floortile/instance-10 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-10] solved=True int=71 restarts=1 wall=8.468 
+  [floortile/instance-11 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-12 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-13 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-11 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-11] solved=True int=71 restarts=1 wall=8.579 
+  [floortile/instance-12 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-12] solved=True int=71 restarts=1 wall=9.03 
+  [floortile/instance-13 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-13] solved=True int=71 restarts=1 wall=9.622 
+  [satellite/problem-19 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[satellite/problem-19] solved=True int=34 restarts=0 wall=63.789 
+  [floortile/instance-14 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-15 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-16 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-14 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-14] solved=True int=71 restarts=1 wall=10.215 
+  [floortile/instance-17 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-15 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-15] solved=True int=71 restarts=1 wall=10.807 
+  [floortile/instance-16 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-16] solved=True int=71 restarts=1 wall=11.017 
+  [floortile/instance-17 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-17] solved=True int=71 restarts=1 wall=11.707 
+  [floortile/instance-18 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [gold-miner/instance-1 seg 0] converged int=47 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-1] solved=True int=47 restarts=0 wall=1.466 
+  [floortile/instance-19 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [gold-miner/instance-2 seg 0] converged int=49 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-2] solved=True int=49 restarts=0 wall=1.451 
+  [floortile/instance-20 seg 0] converged int=45 valid=False status=UNSOLVABLE_INCOMPLETELY
+  [floortile/instance-18 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-18] solved=True int=71 restarts=1 wall=12.522 
+  [gold-miner/instance-3 seg 0] converged int=51 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-3] solved=True int=51 restarts=0 wall=1.589 
+  [gold-miner/instance-4 seg 0] converged int=53 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-4] solved=True int=53 restarts=0 wall=1.495 
+  [gold-miner/instance-5 seg 0] converged int=55 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-5] solved=True int=55 restarts=0 wall=1.691 
+  [floortile/instance-19 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-19] solved=True int=71 restarts=1 wall=13.354 
+  [floortile/instance-20 seg 1] converged int=26 valid=True status=SOLVED_SATISFICING
+[floortile/instance-20] solved=True int=71 restarts=1 wall=13.941 
+  [gold-miner/instance-6 seg 0] converged int=57 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-6] solved=True int=57 restarts=0 wall=1.723 
+  [gold-miner/instance-7 seg 0] converged int=59 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-7] solved=True int=59 restarts=0 wall=1.928 
+  [gold-miner/instance-8 seg 0] converged int=61 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-8] solved=True int=61 restarts=0 wall=2.207 
+  [gold-miner/instance-9 seg 0] converged int=63 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-9] solved=True int=63 restarts=0 wall=2.064 
+  [gold-miner/instance-10 seg 0] converged int=65 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-10] solved=True int=65 restarts=0 wall=2.066 
+  [gold-miner/instance-11 seg 0] converged int=67 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-11] solved=True int=67 restarts=0 wall=2.288 
+  [gold-miner/instance-12 seg 0] converged int=69 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-12] solved=True int=69 restarts=0 wall=2.505 
+  [gold-miner/instance-13 seg 0] converged int=71 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-13] solved=True int=71 restarts=0 wall=2.58 
+  [gold-miner/instance-14 seg 0] converged int=73 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-14] solved=True int=73 restarts=0 wall=2.692 
+  [gold-miner/instance-15 seg 0] converged int=75 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-15] solved=True int=75 restarts=0 wall=2.983 
+  [gold-miner/instance-16 seg 0] converged int=77 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-16] solved=True int=77 restarts=0 wall=3.114 
+  [gold-miner/instance-17 seg 0] converged int=79 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-17] solved=True int=79 restarts=0 wall=3.178 
+  [gold-miner/instance-18 seg 0] converged int=81 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-18] solved=True int=81 restarts=0 wall=3.473 
+  [n-puzzle/instance-1 seg 0] converged int=7 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-1] solved=True int=7 restarts=0 wall=0.365 
+  [n-puzzle/instance-2 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-2] solved=True int=5 restarts=0 wall=0.243 
+  [gold-miner/instance-19 seg 0] converged int=83 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-19] solved=True int=83 restarts=0 wall=4.04 
+  [n-puzzle/instance-3 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-3] solved=True int=5 restarts=0 wall=0.274 
+  [gold-miner/instance-20 seg 0] converged int=85 valid=True status=SOLVED_SATISFICING
+[gold-miner/instance-20] solved=True int=85 restarts=0 wall=4.249 
+  [n-puzzle/instance-4 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-4] solved=True int=5 restarts=0 wall=0.334 
+  [n-puzzle/instance-5 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-5] solved=True int=5 restarts=0 wall=0.47 
+  [n-puzzle/instance-6 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-6] solved=True int=5 restarts=0 wall=0.298 
+  [n-puzzle/instance-7 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-7] solved=True int=5 restarts=0 wall=0.329 
+  [n-puzzle/instance-8 seg 0] converged int=4 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-8] solved=True int=4 restarts=0 wall=0.335 
+  [n-puzzle/instance-9 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-9] solved=True int=5 restarts=0 wall=0.606 
+  [n-puzzle/instance-10 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-10] solved=True int=5 restarts=0 wall=0.377 
+  [n-puzzle/instance-11 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+  [n-puzzle/instance-12 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-11] solved=True int=5 restarts=0 wall=0.414 
+[n-puzzle/instance-12] solved=True int=5 restarts=0 wall=0.436 
+  [n-puzzle/instance-13 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-13] solved=True int=5 restarts=0 wall=0.72 
+  [n-puzzle/instance-14 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-14] solved=True int=5 restarts=0 wall=0.504 
+  [n-puzzle/instance-15 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-15] solved=True int=5 restarts=0 wall=0.545 
+  [n-puzzle/instance-16 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-16] solved=True int=5 restarts=0 wall=0.593 
+  [n-puzzle/instance-17 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-17] solved=True int=5 restarts=0 wall=0.888 
+  [n-puzzle/instance-18 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-18] solved=True int=5 restarts=0 wall=0.745 
+  [n-puzzle/instance-19 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-19] solved=True int=5 restarts=0 wall=0.771 
+  [n-puzzle/instance-20 seg 0] converged int=5 valid=True status=SOLVED_SATISFICING
+[n-puzzle/instance-20] solved=True int=5 restarts=0 wall=0.881 
+  [sokoban/instance-1 seg 0] converged int=30 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-1] solved=True int=30 restarts=0 wall=0.763 
+  [sokoban/instance-2 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-2] solved=True int=34 restarts=0 wall=0.702 
+  [sokoban/instance-3 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-3] solved=True int=34 restarts=0 wall=0.77 
+  [sokoban/instance-4 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-4] solved=True int=34 restarts=0 wall=0.94 
+  [sokoban/instance-5 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-5] solved=True int=34 restarts=0 wall=1.246 
+  [sokoban/instance-6 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-6] solved=True int=34 restarts=0 wall=1.168 
+  [sokoban/instance-7 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-7] solved=True int=34 restarts=0 wall=1.363 
+  [sokoban/instance-8 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-8] solved=True int=34 restarts=0 wall=1.797 
+  [sokoban/instance-9 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-9] solved=True int=34 restarts=0 wall=2.135 
+  [sokoban/instance-10 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-10] solved=True int=34 restarts=0 wall=2.356 
+  [sokoban/instance-11 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-11] solved=True int=34 restarts=0 wall=2.938 
+  [sokoban/instance-12 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-12] solved=True int=34 restarts=0 wall=3.497 
+  [sokoban/instance-13 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-13] solved=True int=34 restarts=0 wall=4.209 
+  [sokoban/instance-14 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-14] solved=True int=34 restarts=0 wall=4.954 
+  [sokoban/instance-15 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-15] solved=True int=34 restarts=0 wall=5.848 
+  [sokoban/instance-16 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-16] solved=True int=34 restarts=0 wall=6.747 
+  [sokoban/instance-17 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-17] solved=True int=34 restarts=0 wall=7.701 
+  [sokoban/instance-18 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-18] solved=True int=34 restarts=0 wall=8.801 
+  [sokoban/instance-19 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-19] solved=True int=34 restarts=0 wall=10.003 
+  [sokoban/instance-20 seg 0] converged int=34 valid=True status=SOLVED_SATISFICING
+[sokoban/instance-20] solved=True int=34 restarts=0 wall=11.435 
+solved 160/160 -> <repo>/baselines/olam_plus/results/olam_plus_summary.csv

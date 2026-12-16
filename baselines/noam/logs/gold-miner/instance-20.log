@@ -1,0 +1,30 @@
+# start_utc: 2026-07-23T01:27:10Z
+# argv: <repo>/baseline_NOAM/run_noam_baseline.py --noam-root /anon/noam --protocol cascade-loop --domains-root <repo>/benchmarks_olam/suite_light --domains floortile gold-miner grid n-puzzle rover sokoban --instances-subdir instances --time-limit 3600 --mem-limit-gb 8 --max-jobs 2 --log-dir <repo>/experiments/DH_ASTAR/results/retry16_0723/noam/logs --out-dir <repo>/experiments/DH_ASTAR/results/retry16_0723/noam --out-csv noam_summary.csv
+[normalize] wrapped in (and ...): {"goal": 1}
+>>> outer i=0 plan_source=explore steps=100 interactions=51746 goal_reached=False
+>>> outer i=1 plan_source=explore steps=100 interactions=50105 goal_reached=False
+>>> outer i=2 plan_source=explore steps=100 interactions=51664 goal_reached=False
+>>> outer i=3 plan_source=explore steps=100 interactions=50630 goal_reached=False
+>>> outer i=4 plan_source=explore steps=100 interactions=28813 goal_reached=False
+>>> outer i=5 plan_source=explore steps=100 interactions=50999 goal_reached=False
+>>> outer i=6 plan_source=explore steps=100 interactions=9973 goal_reached=False
+>>> outer i=7 plan_source=explore steps=100 interactions=19621 goal_reached=False
+>>> outer i=8 plan_source=explore steps=100 interactions=19305 goal_reached=False
+>>> outer i=9 plan_source=explore steps=100 interactions=20063 goal_reached=False
+>>> outer i=10 plan_source=explore steps=100 interactions=51204 goal_reached=False
+>>> outer i=11 plan_source=explore steps=100 interactions=18730 goal_reached=False
+>>> outer i=12 plan_source=explore steps=100 interactions=12219 goal_reached=False
+>>> outer i=13 plan_source=explore steps=100 interactions=12391 goal_reached=False
+>>> outer i=14 plan_source=explore steps=100 interactions=50683 goal_reached=False
+>>> outer i=15 plan_source=explore steps=100 interactions=23178 goal_reached=False
+>>> outer i=16 plan_source=explore steps=100 interactions=30482 goal_reached=False
+>>> outer i=17 plan_source=explore steps=100 interactions=34277 goal_reached=False
+>>> outer i=18 plan_source=explore steps=100 interactions=15043 goal_reached=False
+>>> outer i=19 plan_source=explore steps=100 interactions=47197 goal_reached=False
+[cascade_stats] {"solve_calls": {"optimistic": 21, "safe": 21}, "solved": {"optimistic": 0, "safe": 0}}
+[interactions] {"gt_action_attempts": 648324}
+[timing summary] total plan_model_export=0.000s total plan_solve=764.601s
+[sound model post-loop] plan_found=False goal_on_gt=False
+[online loop] wall 3645.894s  (outer iterations=21, stop_reason='timeout', goal_reached=False)
+[stop] timeout: soft time limit reached without reaching the goal
+# end_utc: 2026-07-23T02:27:57Z

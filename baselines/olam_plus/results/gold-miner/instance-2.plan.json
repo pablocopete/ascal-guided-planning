@@ -1,0 +1,55 @@
+[
+ {
+  "action": "pickup-laser",
+  "params": [
+   "loc0"
+  ]
+ },
+ {
+  "action": "fire-laser",
+  "params": [
+   "loc0",
+   "loc1"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "loc0",
+   "loc1"
+  ]
+ },
+ {
+  "action": "fire-laser",
+  "params": [
+   "loc1",
+   "loc2"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "loc1",
+   "loc2"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "loc2",
+   "loc3"
+  ]
+ },
+ {
+  "action": "putdown-laser",
+  "params": [
+   "loc3"
+  ]
+ },
+ {
+  "action": "pick-gold",
+  "params": [
+   "loc3"
+  ]
+ }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "action": "move-up",
+    "params": [
+      "robot0",
+      "tile1",
+      "tile2"
+    ]
+  },
+  {
+    "action": "paint-down",
+    "params": [
+      "robot0",
+      "tile1",
+      "tile2",
+      "white"
+    ]
+  }
+]

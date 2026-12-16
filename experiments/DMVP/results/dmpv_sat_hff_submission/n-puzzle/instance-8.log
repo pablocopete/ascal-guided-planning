@@ -1,0 +1,23 @@
+# argv: ['<repo>/experiments/DMVP/scripts/loop_ascal_cascade.py', '--domain', 'n-puzzle', '--problem', 'instances/instance-8.pddl', '--benchmarks-root', '<repo>/benchmarks_olam/suite_light', '--results-root', '<repo>/experiments/DMVP/results/greedy_0725/greedy/olam', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--tiers', 'sound,border,complete', '--terminate-on', 'first-goal', '--track-version-space']
+# log_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/olam/n-puzzle/instance-8.log
+# start_utc: 2026-07-25T04:16:14Z
+Loaded: domain.pddl + instance-8.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_mode": "hff", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "first-goal", "tier_backoff": true, "tiers": ["sound", "border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[timing] initial UP export (sound): 0.0001s  |  inject: 0.0000s
+Planning actions (sound): 0
+[demos_processed] {"negative_total": 13, "per_action": {"move": {"negative": 13, "positive": 9}}, "positive_total": 9, "repeated_skipped": 0}
+[sound_complete_convergence] {"domain_action_count": 1, "converged_action_count": 0, "per_action": {"move": {"converged": false, "n_pre_interval": 12, "n_eff_proxy": 1, "total": 12}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {"sound": 13}, "exports": {"border": 14, "sound": 1}, "solve_calls": {"border": 14, "sound": 1}, "unsat": {"sound": 1}}
+[interactions] {"gt_action_attempts": 22}
+# version_space_history_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/olam/n-puzzle/instance-8.vshist.jsonl (15 samples)
+[timing] {"export_sec": 0.0241, "learn_sec": 0.0015, "rollout_sec": 0.0145, "solve_sec": 9.1879}
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 9.857s  (outer iterations=14, stop_reason='goal', goal_reached=True)
+[stop] goal: GT state after full simulated plan satisfies PDDL goals
+[timing summary] total plan_model_export=0.024s  total plan_solve=9.188s  avg plan_model_export/iter=0.002s  avg plan_solve/iter=0.656s
+[summary] {'plan_found': 14, 'plan_found_sound': 0, 'plan_found_border': 14, 'plan_found_complete': 0, 'plan_verified': 1, 'plan_spurious': 13, 'no_plan': 0} learn_steps 22 exported_UP_actions_end 1 (started 0)
+[plan_validation] {"plan_length": 9, "plan_source": "border", "reason": "ok", "steps": 9, "valid": true}
+[version_space_final] {"all_exact": true, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 1, "exact_total": 12, "n_pre": 12, "upper_bound_total": 12}
+[plan_file] instance-8.plan (9 steps)
+# end_utc: 2026-07-25T04:16:24Z

@@ -1,0 +1,141 @@
+[
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "groundstation1",
+      "groundstation2"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "planet5",
+      "groundstation1"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "star0",
+      "groundstation1"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite0",
+      "star4",
+      "groundstation2"
+    ]
+  },
+  {
+    "action": "switch_on",
+    "params": [
+      "instrument5",
+      "satellite1"
+    ]
+  },
+  {
+    "action": "calibrate",
+    "params": [
+      "satellite1",
+      "instrument5",
+      "star0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "planet5",
+      "star0"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite1",
+      "planet5",
+      "instrument5",
+      "spectrograph2"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "planet7",
+      "planet5"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite1",
+      "planet7",
+      "instrument5",
+      "image0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "star0",
+      "planet7"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "star6",
+      "star0"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite1",
+      "star6",
+      "instrument5",
+      "image0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "star0",
+      "star6"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "star4",
+      "star0"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite1",
+      "star4",
+      "instrument5",
+      "image0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "star0",
+      "star4"
+    ]
+  }
+]

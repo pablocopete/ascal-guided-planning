@@ -1,0 +1,387 @@
+[
+  {
+    "action": "up",
+    "params": [
+      "f0",
+      "f6"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f6",
+      "f5"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f5",
+      "f6"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f6",
+      "f4"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f4",
+      "f1"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f1",
+      "f4"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f4",
+      "f5"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f5",
+      "f6"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f6",
+      "f3"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f3",
+      "f0"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f0",
+      "f3"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f3",
+      "f2"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f2",
+      "p2"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f2",
+      "f7"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f7",
+      "f1"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f1",
+      "p1"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f1",
+      "p3"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f1",
+      "f0"
+    ]
+  },
+  {
+    "action": "depart",
+    "params": [
+      "f0",
+      "p3"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f0",
+      "f1"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f1",
+      "f6"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f6",
+      "f0"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f0",
+      "f1"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f1",
+      "f7"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f7",
+      "f3"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f3",
+      "f2"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f2",
+      "f6"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f6",
+      "f2"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f2",
+      "f3"
+    ]
+  },
+  {
+    "action": "depart",
+    "params": [
+      "f3",
+      "p1"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f3",
+      "f5"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f5",
+      "f4"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f4",
+      "f0"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f0",
+      "f1"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f1",
+      "f7"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f7",
+      "f0"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f0",
+      "f5"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f5",
+      "f7"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f7",
+      "f3"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f3",
+      "f6"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f6",
+      "p0"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f6",
+      "f7"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f7",
+      "f5"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f5",
+      "f1"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f1",
+      "p1"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f1",
+      "p3"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f1",
+      "p1"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f1",
+      "f4"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f4",
+      "f6"
+    ]
+  },
+  {
+    "action": "board",
+    "params": [
+      "f6",
+      "p0"
+    ]
+  },
+  {
+    "action": "depart",
+    "params": [
+      "f6",
+      "p2"
+    ]
+  },
+  {
+    "action": "up",
+    "params": [
+      "f6",
+      "f7"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f7",
+      "f5"
+    ]
+  },
+  {
+    "action": "down",
+    "params": [
+      "f5",
+      "f3"
+    ]
+  },
+  {
+    "action": "depart",
+    "params": [
+      "f3",
+      "p0"
+    ]
+  }
+]

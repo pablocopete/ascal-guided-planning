@@ -1,0 +1,23 @@
+# argv: ['<repo>/experiments/DMVP/scripts/loop_ascal_cascade.py', '--domain', 'floortile', '--problem', 'instances/instance-12.pddl', '--benchmarks-root', '<repo>/benchmarks_olam/suite_light', '--results-root', '<repo>/experiments/DMVP/results/greedy_0725/greedy/olam', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--tiers', 'sound,border,complete', '--terminate-on', 'first-goal', '--track-version-space']
+# log_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/olam/floortile/instance-12.log
+# start_utc: 2026-07-24T23:33:35Z
+Loaded: domain.pddl + instance-12.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_mode": "hff", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "first-goal", "tier_backoff": true, "tiers": ["sound", "border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[timing] initial UP export (sound): 0.0002s  |  inject: 0.0000s
+Planning actions (sound): 0
+[demos_processed] {"negative_total": 46, "per_action": {"move-down": {"negative": 7, "positive": 0}, "move-left": {"negative": 7, "positive": 0}, "move-right": {"negative": 7, "positive": 0}, "move-up": {"negative": 2, "positive": 12}, "paint-down": {"negative": 16, "positive": 12}, "paint-up": {"negative": 7, "positive": 2}}, "positive_total": 26, "repeated_skipped": 11}
+[sound_complete_convergence] {"domain_action_count": 7, "converged_action_count": 0, "per_action": {"change-color": {"converged": false, "n_pre_interval": 1024, "n_eff_proxy": 16, "total": 5184}, "paint-up": {"converged": false, "n_pre_interval": 61440, "n_eff_proxy": 32, "total": 304128}, "paint-down": {"converged": false, "n_pre_interval": 70656, "n_eff_proxy": 32, "total": 377856}, "move-up": {"converged": false, "n_pre_interval": 4608, "n_eff_proxy": 1, "total": 4608}, "move-down": {"converged": false, "n_pre_interval": 50331648, "n_eff_proxy": 256, "total": 1289945088}, "move-right": {"converged": false, "n_pre_interval": 50331648, "n_eff_proxy": 256, "total": 1289945088}, "move-left": {"converged": false, "n_pre_interval": 50331648, "n_eff_proxy": 256, "total": 1289945088}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {"sound": 43}, "exports": {"border": 46, "sound": 4}, "solve_calls": {"border": 46, "sound": 4}, "unsat": {"sound": 3}}
+[interactions] {"gt_action_attempts": 83}
+# version_space_history_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/olam/floortile/instance-12.vshist.jsonl (48 samples)
+[timing] {"export_sec": 0.8172, "learn_sec": 0.0149, "rollout_sec": 0.1712, "solve_sec": 180.0839}
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 181.436s  (outer iterations=47, stop_reason='goal', goal_reached=True)
+[stop] goal: GT state after full simulated plan satisfies PDDL goals
+[timing summary] total plan_model_export=0.817s  total plan_solve=180.084s  avg plan_model_export/iter=0.017s  avg plan_solve/iter=3.832s
+[summary] {'plan_found': 47, 'plan_found_sound': 1, 'plan_found_border': 46, 'plan_found_complete': 0, 'plan_verified': 1, 'plan_spurious': 46, 'no_plan': 0} learn_steps 72 exported_UP_actions_end 3 (started 0)
+[plan_validation] {"plan_length": 24, "plan_source": "sound", "reason": "ok", "steps": 24, "valid": true}
+[version_space_final] {"all_exact": false, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 7, "exact_total": 3870527040, "n_pre": 151132672, "upper_bound_total": 38658953728}
+[plan_file] instance-12.plan (24 steps)
+# end_utc: 2026-07-24T23:36:37Z

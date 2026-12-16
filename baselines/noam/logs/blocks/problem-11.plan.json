@@ -1,0 +1,123 @@
+[
+  {
+    "action": "unstack",
+    "params": [
+      "b2",
+      "b4"
+    ]
+  },
+  {
+    "action": "stack",
+    "params": [
+      "b2",
+      "b1"
+    ]
+  },
+  {
+    "action": "unstack",
+    "params": [
+      "b4",
+      "b6"
+    ]
+  },
+  {
+    "action": "stack",
+    "params": [
+      "b4",
+      "b2"
+    ]
+  },
+  {
+    "action": "unstack",
+    "params": [
+      "b6",
+      "b8"
+    ]
+  },
+  {
+    "action": "stack",
+    "params": [
+      "b6",
+      "b5"
+    ]
+  },
+  {
+    "action": "unstack",
+    "params": [
+      "b4",
+      "b2"
+    ]
+  },
+  {
+    "action": "putdown",
+    "params": [
+      "b4"
+    ]
+  },
+  {
+    "action": "unstack",
+    "params": [
+      "b2",
+      "b1"
+    ]
+  },
+  {
+    "action": "stack",
+    "params": [
+      "b2",
+      "b8"
+    ]
+  },
+  {
+    "action": "pickup",
+    "params": [
+      "b1"
+    ]
+  },
+  {
+    "action": "stack",
+    "params": [
+      "b1",
+      "b6"
+    ]
+  },
+  {
+    "action": "unstack",
+    "params": [
+      "b2",
+      "b8"
+    ]
+  },
+  {
+    "action": "putdown",
+    "params": [
+      "b2"
+    ]
+  },
+  {
+    "action": "pickup",
+    "params": [
+      "b8"
+    ]
+  },
+  {
+    "action": "stack",
+    "params": [
+      "b8",
+      "b4"
+    ]
+  },
+  {
+    "action": "pickup",
+    "params": [
+      "b2"
+    ]
+  },
+  {
+    "action": "stack",
+    "params": [
+      "b2",
+      "b8"
+    ]
+  }
+]

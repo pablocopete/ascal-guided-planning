@@ -1,0 +1,29 @@
+# argv: ['<repo>/experiments/DMVP/scripts/loop_ascal_cascade.py', '--domain', 'blocks', '--problem', 'problems/problem-04.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/DMVP/results/optimal_hybrid_gapfix_0727/optimal_hybrid/dmvp', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--fd-mode-certify', 'lmcut', '--certify-search-time-limit', '900', '--tiers', 'border,complete', '--terminate-on', 'hybrid-optimal', '--track-version-space']
+# log_file: <repo>/experiments/DMVP/results/optimal_hybrid_gapfix_0727/optimal_hybrid/dmvp/blocks/problem-04.log
+# start_utc: 2026-07-27T21:31:10Z
+Loaded: domain.pddl + problem-04.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_engine_certify": "fast-downward-opt", "fd_mode": "hff", "fd_mode_certify": "lmcut", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "hybrid-optimal", "tier_backoff": true, "tiers": ["border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[planner_config_certify] {"ascal_version": "0.2.0", "certify_search_chain": ["astar(lmcut())", "astar(hmax())"], "certify_search_time_limit": "900", "engine": "fast-downward-opt", "fast_downward_search_config": "astar(lmcut())", "fast_downward_version": "24.06+", "fd_mode": "lmcut", "optimality_guarantee": "optimal", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[timing] initial UP export (sound): 0.0002s  |  inject: 0.0000s
+Planning actions (sound): 0
+[hybrid_stage] switch explore -> certify at iter 57 (explore incumbent plan_source=complete)
+[feasible_validation] {"certified_optimal": false, "found_at_iter": 57, "plan_length": 44, "plan_source": "complete", "reason": "ok", "steps": 44, "valid": true}
+[feasible_plan_file] problem-04.feasible.plan (44 steps)
+[certify_heuristic] using astar(hmax()) at iter 58
+[demos_processed] {"negative_total": 57, "per_action": {"pickup": {"negative": 6, "positive": 12}, "putdown": {"negative": 6, "positive": 13}, "stack": {"negative": 37, "positive": 17}, "unstack": {"negative": 8, "positive": 18}}, "positive_total": 60, "repeated_skipped": 45}
+[sound_complete_convergence] {"domain_action_count": 4, "converged_action_count": 0, "per_action": {"pickup": {"converged": false, "n_pre_interval": 2, "n_eff_proxy": 1, "total": 2}, "putdown": {"converged": false, "n_pre_interval": 8, "n_eff_proxy": 1, "total": 8}, "stack": {"converged": false, "n_pre_interval": 64, "n_eff_proxy": 8, "total": 216}, "unstack": {"converged": false, "n_pre_interval": 32, "n_eff_proxy": 8, "total": 108}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {}, "certify_heuristic": "hmax", "exports": {"border": 58, "complete": 3, "sound": 1}, "refused": {"border": 2}, "solve_calls": {"border": 58, "complete": 3}, "unsat": {}}
+[interactions] {"gt_action_attempts": 162}
+# version_space_history_file: <repo>/experiments/DMVP/results/optimal_hybrid_gapfix_0727/optimal_hybrid/dmvp/blocks/problem-04.vshist.jsonl (60 samples)
+[timing] {"export_sec": 0.2665, "learn_sec": 0.0056, "rollout_sec": 0.072, "solve_sec": 19.2601}
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 20.454s  (outer iterations=59, stop_reason='goal', goal_reached=True)
+[stop] goal: GT state after full simulated plan satisfies PDDL goals
+[timing summary] total plan_model_export=0.267s  total plan_solve=19.260s  avg plan_model_export/iter=0.005s  avg plan_solve/iter=0.326s
+[summary] {'plan_found': 59, 'plan_found_sound': 0, 'plan_found_border': 56, 'plan_found_complete': 3, 'plan_verified': 2, 'plan_spurious': 57, 'no_plan': 0} learn_steps 117 exported_UP_actions_end 4 (started 0)
+[plan_validation] {"plan_length": 22, "plan_source": "complete", "reason": "ok", "steps": 22, "valid": true}
+[feasible_plan_file] superseded by the certified plan, removed
+[version_space_final] {"all_exact": true, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 4, "exact_total": 334, "n_pre": 106, "upper_bound_total": 778}
+[plan_file] problem-04.plan (22 steps)
+# end_utc: 2026-07-27T21:31:30Z

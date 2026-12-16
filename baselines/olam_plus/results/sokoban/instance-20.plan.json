@@ -1,0 +1,202 @@
+[
+ {
+  "action": "push",
+  "params": [
+   "l0",
+   "l1",
+   "l2",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l1",
+   "l2",
+   "l3",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l2",
+   "l3",
+   "l4",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l3",
+   "l4",
+   "l5",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l4",
+   "l5",
+   "l6",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l5",
+   "l6",
+   "l7",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l6",
+   "l7",
+   "l8",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l7",
+   "l8",
+   "l9",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l8",
+   "l9",
+   "l10",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l9",
+   "l10",
+   "l11",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l10",
+   "l11",
+   "l12",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l11",
+   "l12",
+   "l13",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l12",
+   "l13",
+   "l14",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l13",
+   "l14",
+   "l15",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l14",
+   "l15",
+   "l16",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l15",
+   "l16",
+   "l17",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l16",
+   "l17",
+   "l18",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l17",
+   "l18",
+   "l19",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l18",
+   "l19",
+   "l20",
+   "right",
+   "box0"
+  ]
+ },
+ {
+  "action": "push",
+  "params": [
+   "l19",
+   "l20",
+   "l21",
+   "right",
+   "box0"
+  ]
+ }
+]

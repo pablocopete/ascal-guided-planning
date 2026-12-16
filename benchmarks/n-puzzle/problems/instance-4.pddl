@@ -1,0 +1,32 @@
+(define (problem npuzzle_light_6)
+(:domain n-puzzle-typed)
+(:objects
+p1 p2 p3 p4 p5 p6 - position
+t1 t2 t3 t4 t5 - tile
+)
+(:init
+(neighbor p1 p2)
+(neighbor p2 p1)
+(neighbor p2 p3)
+(neighbor p3 p2)
+(neighbor p3 p4)
+(neighbor p4 p3)
+(neighbor p4 p5)
+(neighbor p5 p4)
+(neighbor p5 p6)
+(neighbor p6 p5)
+(at t1 p1)
+(at t2 p2)
+(at t3 p3)
+(at t4 p4)
+(at t5 p5)
+(empty p6)
+)
+(:goal (and
+(at t1 p2)
+(at t2 p3)
+(at t3 p4)
+(at t4 p5)
+(at t5 p6)
+))
+)

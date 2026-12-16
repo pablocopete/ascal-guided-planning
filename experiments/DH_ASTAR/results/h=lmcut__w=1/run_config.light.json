@@ -1,0 +1,20 @@
+{
+  "deferred_heuristic": false,
+  "fast_heuristics": false,
+  "heuristic": "lmcut",
+  "max_iterations": 0,
+  "mem_limit_gb": 8.0,
+  "monotone_heuristic": "auto",
+  "prune_by_incumbent": true,
+  "rebuild_debounce": 0,
+  "rebuild_warmup": 0,
+  "src": "suite_light",
+  "suffix_fail_backoff": 3,
+  "suffix_planning": true,
+  "suffix_satisficing": true,
+  "suffix_satisficing_bound": 15,
+  "time_limit_sec": 3600.0,
+  "trace": false,
+  "use_g_cost": true,
+  "weight": 1.0
+}

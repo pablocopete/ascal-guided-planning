@@ -1,0 +1,23 @@
+# argv: ['<repo>/experiments/DMVP/scripts/loop_ascal_cascade.py', '--domain', 'driverlog', '--problem', 'problems/problem-01.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/DMVP/results/greedy_0725/greedy/dmvp', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--tiers', 'sound,border,complete', '--terminate-on', 'first-goal', '--track-version-space']
+# log_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/dmvp/driverlog/problem-01.log
+# start_utc: 2026-07-24T23:31:24Z
+Loaded: domain_original.pddl + problem-01.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_mode": "hff", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "first-goal", "tier_backoff": true, "tiers": ["sound", "border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[timing] initial UP export (sound): 0.0001s  |  inject: 0.0000s
+Planning actions (sound): 0
+[demos_processed] {"negative_total": 24, "per_action": {"board_truck": {"negative": 3, "positive": 2}, "disembark_truck": {"negative": 4, "positive": 0}, "drive_truck": {"negative": 4, "positive": 2}, "load_truck": {"negative": 3, "positive": 4}, "unload_truck": {"negative": 10, "positive": 3}, "walk": {"negative": 0, "positive": 1}}, "positive_total": 12, "repeated_skipped": 25}
+[sound_complete_convergence] {"domain_action_count": 6, "converged_action_count": 0, "per_action": {"load_truck": {"converged": false, "n_pre_interval": 2, "n_eff_proxy": 2, "total": 2}, "unload_truck": {"converged": false, "n_pre_interval": 2, "n_eff_proxy": 2, "total": 2}, "board_truck": {"converged": false, "n_pre_interval": 8, "n_eff_proxy": 2, "total": 8}, "disembark_truck": {"converged": false, "n_pre_interval": 212, "n_eff_proxy": 256, "total": 3681}, "drive_truck": {"converged": false, "n_pre_interval": 832, "n_eff_proxy": 16, "total": 3136}, "walk": {"converged": false, "n_pre_interval": 64, "n_eff_proxy": 1, "total": 64}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {"sound": 20}, "exports": {"border": 25, "sound": 6}, "solve_calls": {"border": 25, "sound": 6}, "unsat": {"sound": 5}}
+[interactions] {"gt_action_attempts": 61}
+# version_space_history_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/dmvp/driverlog/problem-01.vshist.jsonl (27 samples)
+[timing] {"export_sec": 0.0714, "learn_sec": 0.0014, "rollout_sec": 0.0122, "solve_sec": 3.3029}
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 3.731s  (outer iterations=26, stop_reason='goal', goal_reached=True)
+[stop] goal: GT state after full simulated plan satisfies PDDL goals
+[timing summary] total plan_model_export=0.071s  total plan_solve=3.303s  avg plan_model_export/iter=0.003s  avg plan_solve/iter=0.127s
+[summary] {'plan_found': 26, 'plan_found_sound': 1, 'plan_found_border': 25, 'plan_found_complete': 0, 'plan_verified': 1, 'plan_spurious': 25, 'no_plan': 0} learn_steps 36 exported_UP_actions_end 5 (started 0)
+[plan_validation] {"plan_length": 7, "plan_source": "sound", "reason": "ok", "steps": 7, "valid": true}
+[version_space_final] {"all_exact": true, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 6, "exact_total": 6893, "n_pre": 1120, "upper_bound_total": 67672}
+[plan_file] problem-01.plan (7 steps)
+# end_utc: 2026-07-24T23:31:28Z

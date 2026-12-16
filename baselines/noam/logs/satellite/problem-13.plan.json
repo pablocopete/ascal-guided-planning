@@ -1,0 +1,140 @@
+[
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "groundstation3",
+      "planet7"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "star5",
+      "groundstation3"
+    ]
+  },
+  {
+    "action": "switch_on",
+    "params": [
+      "instrument7",
+      "satellite3"
+    ]
+  },
+  {
+    "action": "switch_on",
+    "params": [
+      "instrument1",
+      "satellite1"
+    ]
+  },
+  {
+    "action": "calibrate",
+    "params": [
+      "satellite1",
+      "instrument1",
+      "groundstation1"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "groundstation3",
+      "star5"
+    ]
+  },
+  {
+    "action": "calibrate",
+    "params": [
+      "satellite3",
+      "instrument7",
+      "groundstation3"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "planet7",
+      "groundstation3"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite3",
+      "planet7",
+      "instrument7",
+      "spectrograph2"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "star5",
+      "planet7"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite3",
+      "star5",
+      "instrument7",
+      "infrared1"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "phenomenon4",
+      "groundstation1"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite1",
+      "phenomenon4",
+      "instrument1",
+      "infrared0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "groundstation1",
+      "phenomenon4"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "planet6",
+      "groundstation1"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite1",
+      "planet6",
+      "instrument1",
+      "infrared0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "groundstation1",
+      "planet6"
+    ]
+  }
+]

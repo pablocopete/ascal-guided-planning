@@ -1,0 +1,140 @@
+[
+  {
+    "action": "switch_on",
+    "params": [
+      "instrument4",
+      "satellite3"
+    ]
+  },
+  {
+    "action": "switch_on",
+    "params": [
+      "instrument0",
+      "satellite0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite0",
+      "phenomenon4",
+      "groundstation0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "star1",
+      "phenomenon7"
+    ]
+  },
+  {
+    "action": "calibrate",
+    "params": [
+      "satellite3",
+      "instrument4",
+      "star1"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "phenomenon5",
+      "star1"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite3",
+      "phenomenon5",
+      "instrument4",
+      "image1"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "phenomenon7",
+      "phenomenon5"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "planet6",
+      "phenomenon7"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite3",
+      "planet6",
+      "instrument4",
+      "image1"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite3",
+      "phenomenon7",
+      "planet6"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite0",
+      "star3",
+      "phenomenon4"
+    ]
+  },
+  {
+    "action": "calibrate",
+    "params": [
+      "satellite0",
+      "instrument0",
+      "star3"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite0",
+      "phenomenon4",
+      "star3"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite0",
+      "phenomenon4",
+      "instrument0",
+      "spectrograph0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite0",
+      "phenomenon7",
+      "phenomenon4"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite0",
+      "phenomenon7",
+      "instrument0",
+      "spectrograph0"
+    ]
+  }
+]

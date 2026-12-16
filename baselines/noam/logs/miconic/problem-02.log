@@ -1,0 +1,12 @@
+# start_utc: 2026-07-26T15:41:45Z
+# argv: <repo>/baseline_NOAM/run_noam_baseline.py --noam-root /anon/noam --protocol cascade-loop --domains-root <repo>/benchmarks --domains blocks driverlog miconic satellite --instances-subdir problems --episode-steps 100 --max-outer 500 --time-limit 3600 --mem-limit-gb 8 --no-post-loop-check --max-jobs 4 --log-dir <repo>/baseline_NOAM/results/benchmarks_ipc_0726/logs --out-dir <repo>/baseline_NOAM/results/benchmarks_ipc_0726 --out-csv noam_ipc_summary.csv
+>>> outer i=0 plan_source=explore steps=100 interactions=4088 goal_reached=False
+>>> outer i=1 plan_source=safe steps=15 interactions=15 goal_reached=True
+[plan_saved] problem-02.plan.json steps=15
+[cascade_stats] {"solve_calls": {"optimistic": 1, "safe": 2}, "solved": {"optimistic": 0, "safe": 1}}
+[interactions] {"gt_action_attempts": 4103}
+[timing summary] total plan_model_export=0.000s total plan_solve=0.888s
+[sound model post-loop] plan_found=False goal_on_gt=False
+[online loop] wall 9.057s  (outer iterations=2, stop_reason='goal', goal_reached=True)
+[stop] goal: NOAM reached the PDDL goal on the GT simulator
+# end_utc: 2026-07-26T15:41:54Z

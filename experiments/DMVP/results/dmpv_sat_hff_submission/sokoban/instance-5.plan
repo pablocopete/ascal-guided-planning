@@ -1,0 +1,5 @@
+(push l0 l1 l2 right box0)
+(push l1 l2 l3 right box0)
+(push l2 l3 l4 right box0)
+(push l3 l4 l5 right box0)
+(push l4 l5 l6 right box0)

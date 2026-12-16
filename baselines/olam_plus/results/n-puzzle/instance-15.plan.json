@@ -1,0 +1,130 @@
+[
+ {
+  "action": "move",
+  "params": [
+   "t16",
+   "p16",
+   "p17"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t15",
+   "p15",
+   "p16"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t14",
+   "p14",
+   "p15"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t13",
+   "p13",
+   "p14"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t12",
+   "p12",
+   "p13"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t11",
+   "p11",
+   "p12"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t10",
+   "p10",
+   "p11"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t9",
+   "p9",
+   "p10"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t8",
+   "p8",
+   "p9"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t7",
+   "p7",
+   "p8"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t6",
+   "p6",
+   "p7"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t5",
+   "p5",
+   "p6"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t4",
+   "p4",
+   "p5"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t3",
+   "p3",
+   "p4"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t2",
+   "p2",
+   "p3"
+  ]
+ },
+ {
+  "action": "move",
+  "params": [
+   "t1",
+   "p1",
+   "p2"
+  ]
+ }
+]

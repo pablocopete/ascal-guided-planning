@@ -1,0 +1,22 @@
+(define (problem goldminer_light_5)
+(:domain gold-miner-typed)
+(:objects
+loc0 loc1 loc2 loc3 loc4 - LOC
+)
+(:init
+(arm-empty)
+(connected loc0 loc1)
+(connected loc1 loc2)
+(connected loc2 loc3)
+(connected loc3 loc4)
+(laser-at loc0)
+(clear loc0)
+(soft-rock-at loc1)
+(soft-rock-at loc2)
+(soft-rock-at loc3)
+(clear loc4)
+(gold-at loc4)
+(robot-at loc0)
+)
+(:goal (holds-gold))
+)

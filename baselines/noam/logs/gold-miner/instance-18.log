@@ -1,0 +1,28 @@
+# start_utc: 2026-07-23T01:03:35Z
+# argv: <repo>/baseline_NOAM/run_noam_baseline.py --noam-root /anon/noam --protocol cascade-loop --domains-root <repo>/benchmarks_olam/suite_light --domains floortile gold-miner grid n-puzzle rover sokoban --instances-subdir instances --time-limit 3600 --mem-limit-gb 8 --max-jobs 2 --log-dir <repo>/experiments/DH_ASTAR/results/retry16_0723/noam/logs --out-dir <repo>/experiments/DH_ASTAR/results/retry16_0723/noam --out-csv noam_summary.csv
+[normalize] wrapped in (and ...): {"goal": 1}
+>>> outer i=0 plan_source=explore steps=100 interactions=4980 goal_reached=False
+>>> outer i=1 plan_source=explore steps=100 interactions=9201 goal_reached=False
+>>> outer i=2 plan_source=explore steps=100 interactions=50400 goal_reached=False
+>>> outer i=3 plan_source=explore steps=100 interactions=17745 goal_reached=False
+>>> outer i=4 plan_source=explore steps=100 interactions=11578 goal_reached=False
+>>> outer i=5 plan_source=explore steps=100 interactions=6969 goal_reached=False
+>>> outer i=6 plan_source=explore steps=100 interactions=11467 goal_reached=False
+>>> outer i=7 plan_source=explore steps=100 interactions=21814 goal_reached=False
+>>> outer i=8 plan_source=explore steps=100 interactions=18252 goal_reached=False
+>>> outer i=9 plan_source=explore steps=100 interactions=5687 goal_reached=False
+>>> outer i=10 plan_source=explore steps=100 interactions=6571 goal_reached=False
+>>> outer i=11 plan_source=explore steps=100 interactions=44315 goal_reached=False
+>>> outer i=12 plan_source=explore steps=100 interactions=42332 goal_reached=False
+>>> outer i=13 plan_source=explore steps=100 interactions=20097 goal_reached=False
+>>> outer i=14 plan_source=explore steps=100 interactions=24947 goal_reached=False
+>>> outer i=15 plan_source=explore steps=100 interactions=9667 goal_reached=False
+>>> outer i=16 plan_source=explore steps=100 interactions=16026 goal_reached=False
+>>> outer i=17 plan_source=explore steps=49 interactions=35635 goal_reached=True
+[cascade_stats] {"solve_calls": {"optimistic": 18, "safe": 18}, "solved": {"optimistic": 0, "safe": 0}}
+[interactions] {"gt_action_attempts": 357683}
+[timing summary] total plan_model_export=0.000s total plan_solve=287.450s
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 1738.846s  (outer iterations=18, stop_reason='goal', goal_reached=True)
+[stop] goal: NOAM reached the PDDL goal on the GT simulator
+# end_utc: 2026-07-23T01:32:34Z

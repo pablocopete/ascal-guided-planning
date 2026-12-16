@@ -1,0 +1,25 @@
+# argv: ['<repo>/experiments/ModelBased/scripts/loop_ascal_cascade.py', '--domain', 'miconic', '--problem', 'problems/problem-08.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/dmvp', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--fd-mode-certify', 'lmcut', '--tiers', 'border,complete', '--terminate-on', 'hybrid-optimal', '--track-version-space']
+# log_file: <repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/dmvp/miconic/problem-08.log
+# start_utc: 2026-07-26T18:18:05Z
+Loaded: domain.pddl + problem-08.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_engine_certify": "fast-downward-opt", "fd_mode": "hff", "fd_mode_certify": "lmcut", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "hybrid-optimal", "tier_backoff": true, "tiers": ["border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[planner_config_certify] {"ascal_version": "0.2.0", "engine": "fast-downward-opt", "fast_downward_search_config": "astar(lmcut())", "fast_downward_version": "24.06+", "fd_mode": "lmcut", "optimality_guarantee": "optimal", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[timing] initial UP export (sound): 0.0001s  |  inject: 0.0000s
+Planning actions (sound): 0
+[hybrid_stage] switch explore -> certify at iter 22 (explore incumbent plan_source=border)
+[demos_processed] {"negative_total": 22, "per_action": {"board": {"negative": 5, "positive": 10}, "depart": {"negative": 12, "positive": 8}, "down": {"negative": 4, "positive": 6}, "up": {"negative": 1, "positive": 10}}, "positive_total": 34, "repeated_skipped": 19}
+[sound_complete_convergence] {"domain_action_count": 4, "converged_action_count": 0, "per_action": {"board": {"converged": false, "n_pre_interval": 32, "n_eff_proxy": 4, "total": 48}, "depart": {"converged": false, "n_pre_interval": 16, "n_eff_proxy": 2, "total": 16}, "up": {"converged": false, "n_pre_interval": 8, "n_eff_proxy": 1, "total": 8}, "down": {"converged": false, "n_pre_interval": 6, "n_eff_proxy": 1, "total": 6}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {}, "exports": {"border": 23, "complete": 3, "sound": 1}, "solve_calls": {"border": 23, "complete": 3}, "unsat": {"border": 2}}
+[interactions] {"gt_action_attempts": 75}
+# version_space_history_file: <repo>/experiments/ModelBased/results/optimal_hybrid_single_0726/optimal_hybrid/dmvp/miconic/problem-08.vshist.jsonl (25 samples)
+[timing] {"export_sec": 0.0731, "learn_sec": 0.0027, "rollout_sec": 0.0232, "solve_sec": 3.4476}
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 3.869s  (outer iterations=24, stop_reason='goal', goal_reached=True)
+[stop] goal: GT state after full simulated plan satisfies PDDL goals
+[timing summary] total plan_model_export=0.073s  total plan_solve=3.448s  avg plan_model_export/iter=0.003s  avg plan_solve/iter=0.144s
+[summary] {'plan_found': 24, 'plan_found_sound': 0, 'plan_found_border': 21, 'plan_found_complete': 3, 'plan_verified': 2, 'plan_spurious': 22, 'no_plan': 0} learn_steps 56 exported_UP_actions_end 4 (started 0)
+[plan_validation] {"plan_length": 13, "plan_source": "complete", "reason": "ok", "steps": 13, "valid": true}
+[version_space_final] {"all_exact": true, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 4, "exact_total": 78, "n_pre": 62, "upper_bound_total": 174}
+[plan_file] problem-08.plan (13 steps)
+# end_utc: 2026-07-26T18:18:09Z

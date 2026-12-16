@@ -1,0 +1,32 @@
+[
+  {
+    "action": "push",
+    "params": [
+      "l0",
+      "l1",
+      "l2",
+      "right",
+      "box0"
+    ]
+  },
+  {
+    "action": "push",
+    "params": [
+      "l1",
+      "l2",
+      "l3",
+      "right",
+      "box0"
+    ]
+  },
+  {
+    "action": "push",
+    "params": [
+      "l2",
+      "l3",
+      "l4",
+      "right",
+      "box0"
+    ]
+  }
+]

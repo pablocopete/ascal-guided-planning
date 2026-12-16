@@ -1,0 +1,28 @@
+{
+ "domain": "driverlog",
+ "problem": "problem-04",
+ "final_planner": "lama-first",
+ "solved": true,
+ "interactions": 23,
+ "interactions_failed": 15,
+ "restarts_used": 0,
+ "wall_sec": 1.589,
+ "final_stop": "converged",
+ "plan_length": 9,
+ "segments": [
+  {
+   "segment": 0,
+   "stop": "converged",
+   "interactions": 23,
+   "failed": 15,
+   "learned_operators": 6,
+   "learn_sec": 1.385,
+   "plan_sec": 0.179,
+   "plan_found": true,
+   "plan_length": 9,
+   "gt_valid": true,
+   "planner_status": "SOLVED_SATISFICING",
+   "dummy_effect_ops": []
+  }
+ ]
+}

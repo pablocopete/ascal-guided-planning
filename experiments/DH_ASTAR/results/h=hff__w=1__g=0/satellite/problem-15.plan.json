@@ -1,0 +1,101 @@
+[
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite1",
+      "groundstation0",
+      "star4"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite0",
+      "groundstation0",
+      "planet5"
+    ]
+  },
+  {
+    "action": "switch_on",
+    "params": [
+      "instrument3",
+      "satellite0"
+    ]
+  },
+  {
+    "action": "calibrate",
+    "params": [
+      "satellite0",
+      "instrument3",
+      "groundstation0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite0",
+      "star4",
+      "groundstation0"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite0",
+      "star4",
+      "instrument3",
+      "spectrograph0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite0",
+      "phenomenon6",
+      "star4"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite0",
+      "phenomenon6",
+      "instrument3",
+      "spectrograph0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite0",
+      "planet5",
+      "phenomenon6"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite0",
+      "planet5",
+      "instrument3",
+      "spectrograph0"
+    ]
+  },
+  {
+    "action": "turn_to",
+    "params": [
+      "satellite0",
+      "phenomenon7",
+      "planet5"
+    ]
+  },
+  {
+    "action": "take_image",
+    "params": [
+      "satellite0",
+      "phenomenon7",
+      "instrument3",
+      "thermograph2"
+    ]
+  }
+]

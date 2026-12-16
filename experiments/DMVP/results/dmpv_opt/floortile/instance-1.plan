@@ -1,0 +1,2 @@
+(move-up robot0 tile1 tile2)
+(paint-down robot0 tile1 tile2 white)

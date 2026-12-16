@@ -1,0 +1,40 @@
+# argv: ['<repo>/experiments/ModelBased/scripts/run_blind_attempt_all.py', '--domain', 'floortile', '--problem', 'problems/instance-16.pddl', '--benchmarks-root', '<repo>/benchmarks', '--results-root', '<repo>/experiments/ModelBased/results/blind_attempt_all_mem8_0726/count', '--attempt-mode', 'count', '--max-expansions', '0', '--max-wall-sec', '3600', '--mem-limit-gb', '8']
+# log_file: <repo>/experiments/ModelBased/results/blind_attempt_all_mem8_0726/count/floortile/instance-16.log
+# start_utc: 2026-07-26T22:44:21.406Z
+method: blind_ucs_attempt_all attempt_mode=count max_expansions=unlimited max_wall_sec=3600.0 mem_limit_gb=8.0
+mem_limit: RLIMIT_AS = 8589934592 bytes (8.0 GiB)
+domain_file: <repo>/benchmarks/floortile/domain.pddl
+problem_file: <repo>/benchmarks/floortile/problems/instance-16.pddl
+Loaded: domain.pddl + instance-16.pddl
+
+[ucs]
+{
+  "outcome": "ABORT_WALL_TIMEOUT",
+  "wall_time_sec": 3600.014266677201,
+  "max_expansions": 0,
+  "max_wall_sec": 3600.0,
+  "metric": "none_implicit_unit_cost",
+  "applicability": "attempt-all",
+  "attempt_mode": "count",
+  "n_ground_actions": 1735,
+  "expansions": 103013,
+  "gt_action_attempts": 178727555,
+  "attempts_applicable": 341738,
+  "attempts_failed": 178385817,
+  "optimal_cost": null,
+  "iterations": 103013,
+  "nodes_generated": 151814
+}
+
+[gt_replay]
+{
+  "executable": false,
+  "goal_reached": false,
+  "steps_executed": 0,
+  "reason": "no_plan"
+}
+
+[sound model post-loop] plan_found=False goal_on_gt=False
+[online loop] wall 3600.014s  (outer iterations=0, stop_reason='ucs', goal_reached=False)
+[stop] ucs: outcome='ABORT_WALL_TIMEOUT' executable=False reason='no_plan'
+# end_utc: 2026-07-26T23:44:21.791Z

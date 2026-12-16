@@ -1,0 +1,28 @@
+{
+ "domain": "sokoban",
+ "problem": "instance-16",
+ "final_planner": "lama-first",
+ "solved": true,
+ "interactions": 34,
+ "interactions_failed": 30,
+ "restarts_used": 0,
+ "wall_sec": 6.747,
+ "final_stop": "converged",
+ "plan_length": 16,
+ "segments": [
+  {
+   "segment": 0,
+   "stop": "converged",
+   "interactions": 34,
+   "failed": 30,
+   "learned_operators": 2,
+   "learn_sec": 6.575,
+   "plan_sec": 0.155,
+   "plan_found": true,
+   "plan_length": 16,
+   "gt_valid": true,
+   "planner_status": "SOLVED_SATISFICING",
+   "dummy_effect_ops": []
+  }
+ ]
+}

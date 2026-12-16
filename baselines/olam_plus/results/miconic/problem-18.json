@@ -1,0 +1,28 @@
+{
+ "domain": "miconic",
+ "problem": "problem-18",
+ "final_planner": "lama-first",
+ "solved": true,
+ "interactions": 24,
+ "interactions_failed": 15,
+ "restarts_used": 0,
+ "wall_sec": 4.261,
+ "final_stop": "converged",
+ "plan_length": 15,
+ "segments": [
+  {
+   "segment": 0,
+   "stop": "converged",
+   "interactions": 24,
+   "failed": 15,
+   "learned_operators": 4,
+   "learn_sec": 4.045,
+   "plan_sec": 0.208,
+   "plan_found": true,
+   "plan_length": 15,
+   "gt_valid": true,
+   "planner_status": "SOLVED_SATISFICING",
+   "dummy_effect_ops": []
+  }
+ ]
+}

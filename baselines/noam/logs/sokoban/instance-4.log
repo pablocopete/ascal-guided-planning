@@ -1,0 +1,11 @@
+# start_utc: 2026-07-23T11:15:45Z
+# argv: <repo>/baseline_NOAM/run_noam_baseline.py --noam-root /anon/noam --protocol cascade-loop --domains-root <repo>/benchmarks_olam/suite_light --domains floortile gold-miner grid n-puzzle rover sokoban --instances-subdir instances --time-limit 3600 --mem-limit-gb 8 --max-jobs 2 --log-dir <repo>/experiments/DH_ASTAR/results/retry16_0723/noam/logs --out-dir <repo>/experiments/DH_ASTAR/results/retry16_0723/noam --out-csv noam_summary.csv
+[normalize] wrapped in (and ...): {"goal": 1}
+>>> outer i=0 plan_source=explore steps=8 interactions=1097 goal_reached=True
+[cascade_stats] {"solve_calls": {"optimistic": 1, "safe": 1}, "solved": {"optimistic": 0, "safe": 0}}
+[interactions] {"gt_action_attempts": 1097}
+[timing summary] total plan_model_export=0.000s total plan_solve=0.317s
+[sound model post-loop] plan_found=True goal_on_gt=True
+[online loop] wall 4.326s  (outer iterations=1, stop_reason='goal', goal_reached=True)
+[stop] goal: NOAM reached the PDDL goal on the GT simulator
+# end_utc: 2026-07-23T11:15:49Z

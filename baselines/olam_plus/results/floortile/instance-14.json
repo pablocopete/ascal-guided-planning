@@ -1,0 +1,53 @@
+{
+ "domain": "floortile",
+ "problem": "instance-14",
+ "final_planner": "lama-first",
+ "solved": true,
+ "interactions": 71,
+ "interactions_failed": 63,
+ "restarts_used": 1,
+ "wall_sec": 10.215,
+ "final_stop": "converged",
+ "plan_length": 28,
+ "segments": [
+  {
+   "segment": 0,
+   "stop": "converged",
+   "interactions": 45,
+   "failed": 42,
+   "learned_operators": 7,
+   "learn_sec": 5.084,
+   "plan_sec": 0.236,
+   "plan_found": false,
+   "plan_length": null,
+   "gt_valid": false,
+   "planner_status": "UNSOLVABLE_INCOMPLETELY",
+   "dummy_effect_ops": [
+    "change-color",
+    "move-down",
+    "move-left",
+    "move-right",
+    "move-up",
+    "paint-down"
+   ]
+  },
+  {
+   "segment": 1,
+   "stop": "converged",
+   "interactions": 26,
+   "failed": 21,
+   "learned_operators": 7,
+   "learn_sec": 4.641,
+   "plan_sec": 0.233,
+   "plan_found": true,
+   "plan_length": 28,
+   "gt_valid": true,
+   "planner_status": "SOLVED_SATISFICING",
+   "dummy_effect_ops": [
+    "change-color",
+    "move-left",
+    "move-right"
+   ]
+  }
+ ]
+}

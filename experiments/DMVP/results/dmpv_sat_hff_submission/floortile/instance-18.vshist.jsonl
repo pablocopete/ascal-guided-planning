@@ -1,0 +1,10 @@
+{"converged_action_count": 0, "demos": 0, "elapsed": 5.5e-05, "iteration": 0, "probes": 0, "vs_n_pre": 34628174848, "vs_total": 10037492716608}
+{"converged_action_count": 0, "demos": 1, "elapsed": 0.428253, "iteration": 1, "probes": 1, "vs_n_pre": 34628043776, "vs_total": 10037206062144}
+{"converged_action_count": 0, "demos": 2, "elapsed": 0.963333, "iteration": 2, "probes": 2, "vs_n_pre": 30333207552, "vs_total": 8783666091072}
+{"converged_action_count": 0, "demos": 3, "elapsed": 1.729996, "iteration": 3, "probes": 3, "vs_n_pre": 30333207552, "vs_total": 8783666091072}
+{"converged_action_count": 0, "demos": 4, "elapsed": 2.585125, "iteration": 4, "probes": 4, "vs_n_pre": 30333076480, "vs_total": 8783379436608}
+{"converged_action_count": 0, "demos": 5, "elapsed": 3.648419, "iteration": 5, "probes": 5, "vs_n_pre": 26038240256, "vs_total": 7529839465536}
+{"converged_action_count": 0, "demos": 6, "elapsed": 5.001939, "iteration": 6, "probes": 6, "vs_n_pre": 26038240256, "vs_total": 7529839465536}
+{"converged_action_count": 0, "demos": 7, "elapsed": 13.2885, "iteration": 7, "probes": 7, "vs_n_pre": 26038240256, "vs_total": 7529839465536}
+{"converged_action_count": 0, "demos": 8, "elapsed": 22.541036, "iteration": 8, "probes": 8, "vs_n_pre": 26038240256, "vs_total": 7529839465536}
+{"converged_action_count": 0, "demos": 9, "elapsed": 34.403412, "iteration": 9, "probes": 9, "vs_n_pre": 26038240256, "vs_total": 7529839465536}

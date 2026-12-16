@@ -1,0 +1,21 @@
+# argv: ['<repo>/experiments/DMVP/scripts/loop_ascal_cascade.py', '--domain', 'gold-miner', '--problem', 'instances/instance-17.pddl', '--benchmarks-root', '<repo>/benchmarks_olam/suite_light', '--results-root', '<repo>/experiments/DMVP/results/greedy_0725/greedy/olam', '--time-limit', '3600', '--border-export', 'single', '--fd-mode', 'hff', '--tiers', 'sound,border,complete', '--terminate-on', 'first-goal', '--track-version-space']
+# log_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/olam/gold-miner/instance-17.log
+# start_utc: 2026-07-25T02:21:05Z
+Loaded: domain.pddl + instance-17.pddl
+[planner_config] {"ascal_version": "0.2.0", "engine": "fast-downward", "fast_downward_search_config": "lazy_greedy([ff()],preferred=[ff()])", "fast_downward_version": "24.06+", "fd_mode": "hff", "unified_planning_version": "1.3.0", "up_fast_downward_version": "0.5.2"}
+[config] {"border_cap": null, "border_export": "single", "carry_state": false, "explore_on_stuck": false, "fd_engine": "fast-downward", "fd_mode": "hff", "interaction_mode": "cascade", "max_outer": 500, "ms_suffix": false, "terminate_on": "first-goal", "tier_backoff": true, "tiers": ["sound", "border", "complete"], "time_limit_sec": 3600.0, "track_version_space": true}
+[timing] initial UP export (sound): 0.0002s  |  inject: 0.0000s
+Planning actions (sound): 0
+[demos_processed] {"negative_total": 143, "per_action": {"detonate-bomb": {"negative": 62, "positive": 0}, "fire-laser": {"negative": 17, "positive": 2}, "move": {"negative": 33, "positive": 3}, "pick-gold": {"negative": 10, "positive": 0}, "pickup-bomb": {"negative": 10, "positive": 0}, "pickup-laser": {"negative": 4, "positive": 1}, "putdown-laser": {"negative": 7, "positive": 3}}, "positive_total": 9, "repeated_skipped": 223}
+[sound_complete_convergence] {"domain_action_count": 7, "converged_action_count": 0, "per_action": {"move": {"converged": false, "n_pre_interval": 52224, "n_eff_proxy": 2048, "total": 2945160}, "pickup-laser": {"converged": false, "n_pre_interval": 512, "n_eff_proxy": 128, "total": 5832}, "pickup-bomb": {"converged": false, "n_pre_interval": 3145728, "n_eff_proxy": 1048576, "total": 10460353203}, "putdown-laser": {"converged": false, "n_pre_interval": 768, "n_eff_proxy": 128, "total": 8748}, "detonate-bomb": {"converged": false, "n_pre_interval": 824633720832, "n_eff_proxy": 4294967296, "total": 355779876259553472}, "fire-laser": {"converged": false, "n_pre_interval": 196608, "n_eff_proxy": 16384, "total": 28343520}, "pick-gold": {"converged": false, "n_pre_interval": 3145728, "n_eff_proxy": 1048576, "total": 10460353203}}, "criterion": "version_space_size"}
+[cascade_stats] {"backoff_skips": {"sound": 141}, "exports": {"border": 147, "sound": 6}, "solve_calls": {"border": 147, "sound": 6}, "unsat": {"sound": 6}}
+[interactions] {"gt_action_attempts": 375}
+# version_space_history_file: <repo>/experiments/DMVP/results/greedy_0725/greedy/olam/gold-miner/instance-17.vshist.jsonl (148 samples)
+[timing] {"export_sec": 15.9736, "learn_sec": 0.153, "rollout_sec": 0.2832, "solve_sec": 3591.1265}
+[sound model post-loop] plan_found=False goal_on_gt=False
+[online loop] wall 3608.537s  (outer iterations=147, stop_reason='timeout', goal_reached=False)
+[stop] timeout: soft time limit (3600s) reached without goal
+[timing summary] total plan_model_export=15.974s  total plan_solve=3591.126s  avg plan_model_export/iter=0.109s  avg plan_solve/iter=24.429s
+[summary] {'plan_found': 147, 'plan_found_sound': 0, 'plan_found_border': 147, 'plan_found_complete': 0, 'plan_verified': 4, 'plan_spurious': 143, 'no_plan': 0} learn_steps 152 exported_UP_actions_end 4 (started 0)
+[version_space_final] {"all_exact": false, "ascal_version": "0.2.0", "converged_actions": 0, "domain_action_count": 7, "exact_total": 355779897211563138, "n_pre": 824640262400, "upper_bound_total": 3541774868752632020992}
+# end_utc: 2026-07-25T03:21:14Z
