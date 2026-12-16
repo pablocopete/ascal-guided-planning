@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper below."
 title: "ascal-guided-planning"
 type: software
+version: "2.0.0"
 license: GPL-3.0-or-later
 repository-code: "https://github.com/pablocopete/ascal-guided-planning"
 authors:

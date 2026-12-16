@@ -1,0 +1,88 @@
+site_name: ascal-guided-planning
+site_description: Plan while learning action models, with anytime sound and complete approximations.
+repo_url: https://github.com/pablocopete/ascal-guided-planning
+repo_name: ascal-guided-planning
+edit_uri: ""
+copyright: GPL-3.0-or-later
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+  palette:
+    - scheme: default
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - scheme: slate
+      toggle: {icon: material/weather-sunny, name: Light mode}
+
+# Internal working notes, not part of the site (and not committed: see .gitignore).
+exclude_docs: |
+  design.md
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - Installation: installation.md
+      - Quickstart: quickstart.md
+      - Concepts: concepts.md
+  - Guides:
+      - PDDL benchmarks: guides/pddl.md
+      - Your own system: guides/your-system.md
+      - Choosing an algorithm: guides/choosing.md
+      - Learned models and reuse: guides/models.md
+  - Algorithms:
+      - DMPV: algorithms/dmpv.md
+      - DH-A*: algorithms/dh-astar.md
+  - Reference:
+      - Configuration: reference/configuration.md
+      - Command line: reference/cli.md
+      - Python API: reference/api.md
+  - Extending: extending.md
+  - Reproducing AAAI-27: reproducing.md
+  - FAQ: faq.md
+  - Citing: citing.md
+  - Changelog: changelog.md
+  - Development:
+      - Working on the library: development/index.md
+      - Regression checks: development/regression.md
+      - "Phase 2: DH-A*": regression/phase2_dh_astar.md
+      - "Phase 3: DMPV": regression/phase3_dmpv.md
+      - "Phase 4: AAAI-27 runner": regression/phase4_aaai27.md
+      - "Phase 5: usable library": development/phase5.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc: {permalink: true}
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: google
+            show_source: false
+            show_root_heading: true
+            show_root_full_path: false
+            members_order: source
+            merge_init_into_class: true
+            separate_signature: true
+            show_signature_annotations: true
+            filters: ["!^_"]

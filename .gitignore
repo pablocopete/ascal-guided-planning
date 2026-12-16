@@ -3,5 +3,19 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 .ipynb_checkpoints/
-# reruns from experiments/launchers/run_arm.sh
+# reruns made with the AAAI-27 release's launcher (older layout)
 experiments/*_rerun/
+
+# build outputs: documentation (mkdocs build) and packages
+site/
+build/
+dist/
+
+# local regression runs (large; summaries live in docs/regression/)
+.regression/
+
+# reruns of the paper experiments (experiments/aaai27/run_arm.sh)
+experiments/aaai27/reruns/
+
+# Internal design notes (local paths, open decisions); not published.
+docs/design.md

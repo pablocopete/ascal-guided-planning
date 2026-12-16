@@ -1,18 +1,18 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
-[tool.setuptools]
-# No Python package to ship; this project is scripts + benchmarks + results.
-packages = []
+[tool.setuptools.packages.find]
+where = ["src"]
 
 [project]
 name = "ascal-guided-planning"
-version = "1.0.0"
-description = "Code, benchmarks and results for \"Planning while Learning with Anytime Sound and Complete Models\" (AAAI-27)."
+version = "2.0.0"
+description = "Plan while learning action models, using anytime sound and complete approximations (ASCAL)."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "GPL-3.0-or-later" }
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
 authors = [
     { name = "Pablo Copete" },
     { name = "Diego Aineto" },
@@ -20,19 +20,55 @@ authors = [
     { name = "Enrico Scala" },
 ]
 classifiers = [
-    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: POSIX :: Linux",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = [
-    # Must match environment.yml; a divergent pin here silently reproduces a
-    # different learner than the one behind the reported numbers.
+    # Exact versions behind the AAAI-27 results (also in environment.yml).
+    # ascal: the learner; a different release learns differently.
     "ascal==0.2.0",
-    "numpy>=1.24",
-    "matplotlib>=3.7",
-    "unified-planning>=1.3.0",
-    "up-fast-downward",
+    "unified-planning==1.3.0",
+    # Fast Downward: DMPV's planner presets are this release's aliases.
+    "up-fast-downward==0.5.2",
+    # DH-A*'s heuristics on M_C (uses pyperplan's grounding internals).
+    "pyperplan==2.1",
+    "up-pyperplan==1.1.0",
 ]
 
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.8"]
+docs = ["mkdocs-material>=9.5", "mkdocstrings[python]>=0.26"]
+# Figures and tables of experiments/aaai27.
+experiments = ["matplotlib>=3.7", "numpy>=1.24"]
+
+[project.scripts]
+ascal-guided-planning = "ascal_guided_planning.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/pablocopete/ascal-guided-planning"
+Documentation = "https://pablocopete.github.io/ascal-guided-planning/"
+
 [tool.pytest.ini_options]
-testpaths = ["experiments/tests"]
+testpaths = ["tests", "experiments/aaai27/tests"]
+pythonpath = ["src"]
+markers = ["slow: takes minutes (deselect with -m 'not slow')"]
+
+[tool.ruff]
+line-length = 100
+# Kept exactly as used for the AAAI-27 paper: the figure script, the baselines,
+# and the scripts behind the regression reports.
+extend-exclude = [
+    "experiments/aaai27/figures/make_figures.py",
+    "baselines",
+    "docs/regression",
+]
+
+[tool.ruff.lint]
+# Errors only (undefined names, unused imports and variables, syntax errors);
+# no style rules, so the algorithm cores stay as in the AAAI-27 archive.
+select = ["F", "E9"]

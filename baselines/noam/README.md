@@ -23,7 +23,7 @@ Two protocols, selected with `--protocol`:
 | | `cascade-loop` (**default**) | `learn-then-plan` |
 |---|---|---|
 | Shape | interleaved — outer loop over NOAM's own cascade | one episode, then a post-hoc replan |
-| Comparable to | `experiments/DMVP/` (Algorithms 1–2) | `baselines/olam_plus/` |
+| Comparable to | DMPV (Algorithms 1–2; `src/ascal_guided_planning/algorithms/dmpv/`) | `baselines/olam_plus/` |
 | `solved` | NOAM reached the GT goal itself | a GT-valid optimal plan on the final safe model |
 
 `cascade-loop` is the protocol behind the reported NOAM numbers; the rationale is

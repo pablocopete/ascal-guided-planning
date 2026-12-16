@@ -17,11 +17,11 @@ dependencies:
     - more-itertools==11.1.0
     - networkx==3.6.1
     - scipy==1.17.1
-    # h_M_C engine in experiments/DH_ASTAR (M_C grounding + hff/hadd/hmax/lmcut
-    # evaluators in mono_weighted_core.py)
+    # h_M_C engine of DH-A* (M_C grounding + hff/hadd/hmax/lmcut evaluators in
+    # src/ascal_guided_planning/algorithms/dh_astar/_core.py)
     - pyperplan==2.1
-     - up-pyperplan==1.1.0
-    # Smoke tests (experiments/tests)
+    - up-pyperplan==1.1.0
+    # Tests (tests/, experiments/aaai27/tests)
     - pytest
     # ASCAL — pinned PyPI release (same as pyproject.toml; no local submodule required).
     - ascal==0.2.0

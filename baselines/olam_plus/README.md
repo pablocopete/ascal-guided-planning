@@ -35,7 +35,7 @@ same versions as the other arms. OLAM is MIT-licensed.
 ## Running
 
 ```bash
-PYTHON=/path/to/olam_env/bin/python bash experiments/launchers/run_arm.sh olam-plus
+PYTHON=/path/to/olam_env/bin/python bash experiments/aaai27/run_arm.sh olam-plus
 # or directly, from this directory:
 PYTHONHASHSEED=0 python scripts/olam_plus.py --out results --jobs 4            # all 8 domains
 PYTHONHASHSEED=0 python scripts/olam_plus.py --out results floortile/instance-3
@@ -47,7 +47,7 @@ PYTHONHASHSEED=0 python scripts/olam_plus.py --out results floortile/instance-3
 
 | File | Content |
 |---|---|
-| `olam_plus_summary.csv` | one row per instance; read by `figures/make_figures.py` |
+| `olam_plus_summary.csv` | one row per instance; read by `experiments/aaai27/figures/make_figures.py` |
 | `<domain>/<instance>.json` | per-segment record: interactions, stop reason, planner status, plan validity |
 | `<domain>/<instance>.learned.pddl` | learned model at the end of the run |
 | `<domain>/<instance>.plan.json` | validated plan, if solved |

@@ -1,0 +1,24 @@
+dh_astar_opt: 32 compared, missing 0 []
+   solved 32/32  plan_cost 32/32  first_cost 28/32  interactions 24/32
+    soft ('blocks/problem-04', [], {'solved': (True, True), 'plan_cost': (22.0, 22.0), 'first_cost': (22.0, 26.0), 'interactions': (5110.0, 5114.0)})
+    soft ('blocks/problem-09', [], {'solved': (True, True), 'plan_cost': (26.0, 26.0), 'first_cost': (26.0, 26.0), 'interactions': (67176.0, 67445.0)})
+    soft ('driverlog/problem-11', [], {'solved': (True, True), 'plan_cost': (13.0, 13.0), 'first_cost': (13.0, 15.0), 'interactions': (1488.0, 1505.0)})
+    soft ('driverlog/problem-12', [], {'solved': (True, True), 'plan_cost': (16.0, 16.0), 'first_cost': (20.0, 18.0), 'interactions': (7482.0, 7723.0)})
+    soft ('satellite/problem-18', [], {'solved': (True, True), 'plan_cost': (11.0, 11.0), 'first_cost': (11.0, 11.0), 'interactions': (53611.0, 55110.0)})
+    soft ('satellite/problem-06', [], {'solved': (True, True), 'plan_cost': (10.0, 10.0), 'first_cost': (10.0, 10.0), 'interactions': (31779.0, 36586.0)})
+    soft ('satellite/problem-04', [], {'solved': (True, True), 'plan_cost': (12.0, 12.0), 'first_cost': (12.0, 12.0), 'interactions': (71728.0, 88088.0)})
+    soft ('satellite/problem-00', [], {'solved': (True, True), 'plan_cost': (12.0, 12.0), 'first_cost': (12.0, 13.0), 'interactions': (80061.0, 66676.0)})
+dh_astar_sat: 32 compared, missing 0 []
+   solved 32/32  plan_cost 32/32  first_cost 30/32  interactions 29/32
+    soft ('blocks/problem-11', [], {'solved': (True, True), 'plan_cost': (12.0, 12.0), 'first_cost': (12.0, 12.0), 'interactions': (312.0, 294.0)})
+    soft ('satellite/problem-03', [], {'solved': (True, True), 'plan_cost': (17.0, 17.0), 'first_cost': (17.0, 17.0), 'interactions': (8220.0, 9454.0)})
+    soft ('satellite/problem-00', [], {'solved': (True, True), 'plan_cost': (14.0, 14.0), 'first_cost': (14.0, 16.0), 'interactions': (35102.0, 35201.0)})
+dmpv_opt: 28 compared, missing 0 []
+   solved 28/28  plan_cost 28/28  first_cost 28/28  interactions 23/28
+    soft ('floortile/instance-3', [], {'solved': (True, True), 'plan_cost': (6.0, 6.0), 'first_cost': (None, None), 'interactions': (178.0, 153.0)})
+    soft ('floortile/instance-2', [], {'solved': (True, True), 'plan_cost': (4.0, 4.0), 'first_cost': (None, None), 'interactions': (112.0, 126.0)})
+    soft ('floortile/instance-4', [], {'solved': (True, True), 'plan_cost': (8.0, 8.0), 'first_cost': (None, None), 'interactions': (244.0, 238.0)})
+    soft ('satellite/problem-03', [], {'solved': (True, True), 'plan_cost': (12.0, 12.0), 'first_cost': (None, None), 'interactions': (320.0, 324.0)})
+    soft ('satellite/problem-17', [], {'solved': (True, True), 'plan_cost': (12.0, 12.0), 'first_cost': (None, None), 'interactions': (237.0, 235.0)})
+dmpv_sat: 29 compared, missing 0 []
+   solved 29/29  plan_cost 29/29  first_cost 29/29  interactions 29/29

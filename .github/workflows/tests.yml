@@ -1,0 +1,48 @@
+# Runs on every push and pull request: lint, then the test suite on each
+# supported Python version. The slow tests (minutes each) run once a week and
+# on demand (Actions tab > Tests > Run workflow).
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1"  # Mondays 03:00 UTC
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "ruff>=0.8"
+      - run: ruff check .
+
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    env:
+      # DMPV is deterministic only with a fixed hash seed (see the FAQ).
+      PYTHONHASHSEED: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: pip install ".[dev]"
+      - name: Tests (fast)
+        if: github.event_name == 'push' || github.event_name == 'pull_request'
+        run: python -m pytest -q -o pythonpath= -m "not slow"
+      - name: Tests (all)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python -m pytest -q -o pythonpath=
