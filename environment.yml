@@ -20,7 +20,7 @@ dependencies:
     # h_M_C engine in experiments/DH_ASTAR (M_C grounding + hff/hadd/hmax/lmcut
     # evaluators in mono_weighted_core.py)
     - pyperplan==2.1
-     - up-pyperplan==1.1.0
+    - up-pyperplan==1.1.0
     # Smoke tests (experiments/tests)
     - pytest
     # ASCAL — pinned PyPI release (same as pyproject.toml; no local submodule required).
