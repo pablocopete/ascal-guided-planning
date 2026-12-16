@@ -5,6 +5,7 @@ name: Tests
 
 on:
   push:
+    branches: ["**"]  # every branch, but not tags (a tag repeats its commit's run)
   pull_request:
   workflow_dispatch:
   schedule:
